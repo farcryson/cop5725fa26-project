@@ -46,7 +46,7 @@ def check_postgres_optional():
     import psycopg
     with psycopg.connect(url) as conn:
         v = conn.execute("SELECT version()").fetchone()[0]
-    print(f"PostgreSQL: OK ({v.split(',')[0]})")
+    print(f"PostgreSQL: OK ({v.decode().split(',')[0]})")
 
 if __name__ == "__main__":
     try:
