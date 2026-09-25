@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 help.txt
 data/raw/
+hn-raw-2024.zip
