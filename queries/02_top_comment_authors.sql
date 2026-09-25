@@ -1,4 +1,5 @@
 -- Question: Which users posted the most comments in 2024?
+-- Difficulty: medium
 
 SELECT
     u.username AS username,

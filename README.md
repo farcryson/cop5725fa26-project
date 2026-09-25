@@ -195,6 +195,38 @@ All outside assistance, including generative AI usage, is documented in:
 COLLABORATORS.md
 ```
 
+## Project 0 Setup
+
+For Project 0, the project environment was initialized with Python, `uv`, DuckDB, pandas, and optional PostgreSQL support.
+
+The initial setup used:
+
+```bash
+uv init
+uv add duckdb pandas
+uv add requests
+uv add --optional postgres "psycopg[binary]"
+```
+
+The original Project 0 sample-generation and environment-verification scripts were:
+
+```bash
+uv run setup/make_sample.py
+uv run setup/verify.py
+```
+
+Project 1 now uses PostgreSQL as the primary database system, as described in the Environment Setup and Loading the Database sections above.
+
+## Parquet and CSV
+
+Apache Parquet is a column-oriented binary file format designed for efficient storage and analytical queries. Unlike CSV, which stores data as plain-text rows and is easy for people and many programs to read directly, Parquet stores data in a compressed columnar representation and preserves data types more efficiently.
+
+I would choose Parquet for larger datasets and analytical workloads where storage size and query performance are important. I would choose CSV for smaller datasets when simplicity, readability, and compatibility with many tools are more important.
+
+## Semester Project Plan
+
+I plan to use the 2024 Hacker News dataset throughout the semester to practice relational database design, SQL analysis, and database-backed data exploration.
+
 ## Repository Structure
 
 ```text

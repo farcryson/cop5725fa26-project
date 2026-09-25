@@ -1,4 +1,5 @@
 -- Question: Which comments reference parent items that are not present in the 2024 slice?
+-- Difficulty: medium
 
 SELECT
     c.item_id AS comment_id,

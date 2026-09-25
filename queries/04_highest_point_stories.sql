@@ -1,4 +1,5 @@
 -- Question: Which stories received the most points?
+-- Difficulty: easy
 
 SELECT
     s.item_id AS story_id,

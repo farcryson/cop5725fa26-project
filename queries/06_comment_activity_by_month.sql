@@ -1,4 +1,5 @@
 -- Question: How did comment activity vary by month during 2024?
+-- Difficulty: medium
 
 SELECT
     DATE_TRUNC(

@@ -1,4 +1,5 @@
 -- Question: Which stories had the highest reported comment counts?
+-- Difficulty: easy
 
 SELECT
     s.item_id AS story_id,

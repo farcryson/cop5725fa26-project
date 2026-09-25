@@ -1,4 +1,5 @@
 -- Question: Among polls present in the 2024 slice, which had the most options and highest total option points?
+-- Difficulty: medium
 
 SELECT
     p.item_id AS poll_id,
