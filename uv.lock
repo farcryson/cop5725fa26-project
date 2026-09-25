@@ -176,22 +176,17 @@ source = { editable = "." }
 dependencies = [
     { name = "duckdb" },
     { name = "pandas" },
-    { name = "requests" },
-]
-
-[package.optional-dependencies]
-postgres = [
     { name = "psycopg", extra = ["binary"] },
+    { name = "requests" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "duckdb", specifier = ">=1.5.5" },
     { name = "pandas", specifier = ">=3.0.5" },
-    { name = "psycopg", extras = ["binary"], marker = "extra == 'postgres'", specifier = ">=3.3.4" },
+    { name = "psycopg", extras = ["binary"], specifier = ">=3.3.4" },
     { name = "requests", specifier = ">=2.34.2" },
 ]
-provides-extras = ["postgres"]
 
 [[package]]
 name = "duckdb"
