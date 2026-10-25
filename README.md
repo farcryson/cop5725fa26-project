@@ -169,7 +169,7 @@ The queries include:
 - user contribution analysis,
 - poll analysis.
 
-## Project 2 — Advanced SQL Analytics
+## Project 2 - Advanced SQL Analytics
 
 Project 2 adds a set of analytical SQL queries over the 2024 Hacker News dataset using advanced SQL techniques including window functions, ranking, period-over-period analysis, cumulative distributions, CTE pipelines, recursive traversal, deduplication, and alternative query formulations.
 
