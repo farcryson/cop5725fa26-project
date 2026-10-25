@@ -139,7 +139,7 @@ More information about the source data is available in:
 data/source.md
 ```
 
-## Running the Queries
+## Project 1 Queries
 
 Eight stakeholder queries are stored in:
 
@@ -168,6 +168,30 @@ The queries include:
 - story and comment activity analysis,
 - user contribution analysis,
 - poll analysis.
+
+## Project 2 — Advanced SQL Analytics
+
+Project 2 adds a set of analytical SQL queries over the 2024 Hacker News dataset using advanced SQL techniques including window functions, ranking, period-over-period analysis, cumulative distributions, CTE pipelines, recursive traversal, deduplication, and alternative query formulations.
+
+The analytics include:
+
+- monthly cumulative comment volume
+- top commenters by month
+- month-over-month comment changes
+- high-engagement story percentiles
+- comment-thread depth analysis
+- unusually high user activity
+- naive vs. window-function performance comparison
+- deduplication of repeated story URLs
+- poll majority analysis
+
+Run all analytics queries with:
+
+```bash
+uv run --env-file .env analytics/run_queries.py
+```
+
+Detailed query descriptions, sample results, observations, and the `EXPLAIN ANALYZE` comparison for the naive and window-function implementations are documented in [`analytics/README.md`](analytics/README.md).
 
 ## ER Diagram
 
@@ -231,6 +255,19 @@ I plan to use the 2024 Hacker News dataset throughout the semester to practice r
 
 ```text
 .
+├── analytics/
+│   ├── README.md
+│   ├── run_queries.py
+│   ├── a01-running-totals.sql
+│   ├── a02-top-n-per-group.sql
+│   ├── a03-period-over-period.sql
+│   ├── a04-cumulative-distribution.sql
+│   ├── a05-recursive-hierarchy.sql
+│   ├── a06-cte-pipeline.sql
+│   ├── a07a-naive.sql
+│   ├── a07b-window.sql
+│   ├── a08-deduplication.sql
+│   └── a09-poll-majority-options.sql
 ├── data/
 │   ├── samples/
 │   └── source.md
