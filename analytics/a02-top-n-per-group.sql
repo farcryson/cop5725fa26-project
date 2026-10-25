@@ -1,5 +1,5 @@
 -- Question: Who were the top 3 most active commenters in each month of 2024?
--- Technique: DENSE_RANK() with PARTITION BY month to rank users by monthly comment count
+-- Technique: RANK() with PARTITION BY month to rank users by monthly comment count
 -- Project 2 requirement: top-N per group
 
 WITH monthly_comment_counts AS (
@@ -22,7 +22,7 @@ ranked_commenters AS (
     SELECT month,
         username,
         user_monthly_comment_count,
-        DENSE_RANK() OVER (
+        RANK() OVER (
             PARTITION BY month
             ORDER BY user_monthly_comment_count DESC
         ) AS monthly_rank

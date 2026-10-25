@@ -52,7 +52,7 @@ This analysis can help community managers identify users who consistently contri
 
 ### Technique
 
-The query first counts comments by user and month. It then uses `DENSE_RANK()` with:
+The query first counts comments by user and month. It then uses `RANK()` with:
 
 `PARTITION BY month`
 
@@ -71,8 +71,6 @@ to independently rank users within each month according to their monthly comment
 ### Interesting Result
 
 `JumpCrisscross` repeatedly appeared among the monthly top three commenters from April through December and ranked first in May, June, July, August, October, and November. This indicates sustained high commenting activity rather than a single isolated spike.
-
-Because `DENSE_RANK()` is used, ties at a rank could cause more than three users to appear for a month.
 
 ---
 
@@ -97,8 +95,8 @@ Monthly comment totals are calculated in a CTE. `LAG()` retrieves the previous m
 | 2024-01-01 | 329,315 | NULL | NULL | NULL |
 | 2024-02-01 | 297,415 | 329,315 | -31,900 | -9.69% |
 | 2024-03-01 | 279,819 | 297,415 | -17,596 | -5.92% |
-| 2024-10-01 | 254,712 | 238,668 | +16,044 | +6.72% |
-| 2024-11-01 | 223,821 | 254,712 | -30,891 | -12.13% |
+| 2024-04-01 | 271,403 | 279,819 | -8,416 | -3.01% |
+| 2024-05-01 | 271,127 | 271,403 | -276 | -0.10% |
 
 ### Interesting Result
 
@@ -355,8 +353,8 @@ A windowed `SUM()` partitions poll options by their parent poll to calculate the
 | Poll: Untested Bird Flu Dairy Boycott | No | 12 | 13 | 92.31% |
 | Poll: How much do you care about platform interoperability? | Very much | 46 | 56 | 82.14% |
 | Poll: Should guidelines be updated to discourage posting 'AI' generated content? | Yes | 6 | 8 | 75.00% |
-| Poll: Do You Like Discord? | No — Discord is not great | 9 | 14 | 64.29% |
-| Poll: Is Google Your Default Search? | no | 7 | 13 | 53.85% |
+| Poll: Would you accept a 25% pay cut in exchange for a 4 day workweek? | No | 45 | 62 | 72.58% |
+| Poll: Is AI Hype a Bubble? | Overhyped and likely to lead to disappointment in the near future. | 246 | 345 | 71.30% |
 
 ### Interesting Result
 
