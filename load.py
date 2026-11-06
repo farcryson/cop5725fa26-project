@@ -9,6 +9,12 @@ import requests
 import time
 
 DATABASE_URL = os.environ["DATABASE_URL"]
+MAX_ROWS = int(os.environ.get("MAX_ROWS", "100000"))
+if MAX_ROWS <= 0:
+    raise ValueError("MAX_ROWS must be a positive integer")
+print(f"[CONFIG] MAX_ROWS soft target (stories + comments): {MAX_ROWS:,}")
+FETCH_USERS = os.environ.get("FETCH_USERS", "0") == "1"
+print(f"[CONFIG] FETCH_USERS: {FETCH_USERS}")
 
 RAW_DIR = Path("data/raw")
 USER_CACHE = RAW_DIR / "firebase-users.jsonl"
@@ -63,6 +69,51 @@ def download_2024(tag, workers=8):
 
         for future in as_completed(futures):
             future.result()
+
+
+# Stories and comments are fetched together, using identical time boundaries.
+# Each cache file represents one COMPLETE six-hour window for one tag.
+SLICE_WINDOW_SECONDS = 6 * 3600
+
+
+def fetch_capped_2024(max_rows):
+    stories, comments = [], []
+    cursor = START_2024
+
+    while cursor < START_2025 and len(stories) + len(comments) < max_rows:
+        end = min(cursor + SLICE_WINDOW_SECONDS, START_2025)
+        fetched = {}
+
+        for tag in ("story", "comment"):
+            path = RAW_DIR / f"slice-{tag}-{cursor}-{end}.json"
+
+            if path.exists():
+                print(f"[SLICE] cached: {path}")
+                with path.open("r", encoding="utf-8") as fh:
+                    fetched[tag] = json.load(fh)
+            else:
+                rows = fetch_items_range(tag, cursor, end)
+                # Save only completed windows, not partially downloaded results.
+                temp_path = path.with_suffix(".json.tmp")
+                temp_path.write_text(json.dumps(rows), encoding="utf-8")
+                temp_path.replace(path)
+                fetched[tag] = rows
+
+        stories.extend(fetched["story"])
+        comments.extend(fetched["comment"])
+        cursor = end
+        print(
+            f"[SLICE] through {datetime.fromtimestamp(cursor, timezone.utc)}: "
+            f"{len(stories):,} stories + {len(comments):,} comments = "
+            f"{len(stories) + len(comments):,} / {max_rows:,}"
+        )
+
+    print(
+        f"[SLICE] selected {len(stories) + len(comments):,} rows, "
+        f"ending at {datetime.fromtimestamp(cursor, timezone.utc)} (UTC); "
+        "target is soft, so the final time window may overshoot."
+    )
+    return stories, comments
 
 
 def load_cached_2024(tag):
@@ -504,15 +555,12 @@ def main():
     with psycopg.connect(DATABASE_URL) as conn:
         run_schema(conn)
 
+        # Keep the small poll/poll-option acquisition path unchanged.
         download_2024("poll", workers=4)
         download_2024("pollopt", workers=4)
-        download_2024("story", workers=8)
-        download_2024("comment", workers=4)
 
         print("\n===== LOADING RAW FILES =====")
-
-        stories = load_cached_2024("story")
-        comments = load_cached_2024("comment")
+        stories, comments = fetch_capped_2024(MAX_ROWS)
         polls = load_cached_2024("poll")
         poll_options = load_cached_2024("pollopt")
 
@@ -569,15 +617,29 @@ def main():
 
         print(f"Total items: {len(item_rows):,}")
 
+        # A chronological slice alone cannot guarantee parent references exist.
+        selected_item_ids = {r["item_id"] for r in item_rows}
+        missing_parent_count = sum(
+            1 for r in comment_rows if r["parent_id"] not in selected_item_ids
+        )
+        print(
+            f"[CHECK] Comments whose parent is outside selected items: "
+            f"{missing_parent_count:,}"
+        )
+
+
         usernames = sorted({
             row["username"]
             for row in item_rows
             if row["username"] is not None
         })
 
-        print("\n===== BUILDING USERS FROM CACHE =====")
-
-        cached_users = load_jsonl_cache(USER_CACHE)
+        if FETCH_USERS:
+            print("\n===== FETCHING USER PROFILES =====")
+            cached_users = fetch_users_parallel(usernames)
+        else:
+            print("\n===== BUILDING USERS FROM CACHE =====")
+            cached_users = load_jsonl_cache(USER_CACHE)
 
         user_rows = []
 
@@ -725,4 +787,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    load_start = time.perf_counter()
+    try:
+        main()
+    finally:
+        elapsed = time.perf_counter() - load_start
+        print(f"[TIMING] Full loader elapsed: {elapsed:.1f} seconds ({elapsed / 60:.2f} minutes)")

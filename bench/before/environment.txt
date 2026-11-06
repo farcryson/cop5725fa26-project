@@ -1,0 +1,37 @@
+client_os                         Windows-11-10.0.26200-SP0
+client_python                     3.14.2
+postgresql_version                PostgreSQL 9.6.24 on x86_64-pc-linux-gnu (Debian 9.6.24-1.pgdg90+1), compiled by gcc (Debian 6.3.0-18+deb9u1) 6.3.0 20170516, 64-bit
+database                          varshith_onteddu
+database_size                     67 MB
+server_started                    2026-11-05 17:09:54.745162+00
+autovacuum                        on
+default_statistics_target         100
+effective_cache_size              4GB
+effective_io_concurrency          1
+enable_bitmapscan                 on
+enable_indexscan                  on
+enable_seqscan                    on
+huge_pages                        try
+maintenance_work_mem              64MB
+max_connections                   100
+max_parallel_workers_per_gather   0
+max_worker_processes              8
+random_page_cost                  4
+seq_page_cost                     1
+server_version                    9.6.24
+shared_buffers                    128MB
+track_io_timing                   off
+work_mem                          4MB
+table:comment                     93462 rows, 42 MB, last analyze 2026-11-05 19:02:43.885501+00
+table:hn_user                     22376 rows, 1560 kB, last analyze 2026-11-05 19:02:43.556507+00
+table:item                        101929 rows, 14 MB, last analyze 2026-11-05 19:02:44.052307+00
+table:poll                        41 rows, 32 kB, last analyze 2026-11-05 19:02:43.630546+00
+table:poll_option                 540 rows, 112 kB, last analyze 2026-11-05 19:02:44.071135+00
+table:story                       7886 rows, 1616 kB, last analyze 2026-11-05 19:02:43.623183+00
+index:comment_pkey                comment, 3000 kB
+index:hn_user_pkey                hn_user, 624 kB
+index:item_item_id_item_type_key  item, 4696 kB
+index:item_pkey                   item, 3192 kB
+index:poll_option_pkey            poll_option, 32 kB
+index:poll_pkey                   poll, 16 kB
+index:story_pkey                  story, 248 kB

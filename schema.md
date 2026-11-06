@@ -99,10 +99,20 @@ karma
 
 are nullable because some Hacker News user profiles were unavailable or were not present in the cached enrichment data.
 
-## Final Design Rationale
 
-The final schema keeps strong foreign-key constraints for relationships that are guaranteed to exist within the loaded database, including subtype membership and known user references.
+| Difference | Reconstruction | Category | Explanation |
+|---|---|---|---|
+| Subtypes represented using an explicit inheritance / ISA interpretation | A | Diagram ambiguity | The ER diagram showed the Item supertype and its subtypes, but it did not specify exactly which relational mapping strategy should be used. Multiple translations of an ISA hierarchy are possible. |
+| Separate `comment_reply` relation | B | My redesign | Reconstruction B followed the earlier diagram, which showed a Comment-Replies relationship. I later removed that relationship from the relational design after considering comments whose parents fall outside the selected 2024 slice. The final schema keeps the source `parent_id` directly in `comment`. |
+| `comment_reply` key treated as `(parent, child)` | B | Reviewer misread | The diagram's cardinalities imply that each comment has one parent while a parent may have many replies. A composite key that permits the same child to appear with multiple parents does not match that intended cardinality. |
+| Author relationship treated as mandatory | B | My redesign | The earlier diagram could be read as requiring every item to have an author. In the final design, `item.username` is nullable because Hacker News items may not always have a usable user value. |
+| Use of `SERIAL` instead of `BIGINT` identifiers | B | My redesign | The final schema uses Hacker News item identifiers directly rather than generating database-local identifiers, so `BIGINT` is more appropriate than `SERIAL`. |
+| Use of `VARCHAR(255)` instead of `TEXT` for text fields | B | My redesign | The source does not impose a meaningful 255-character limit for fields such as titles, usernames, or comment text. The final schema therefore uses `TEXT` where a fixed maximum length is not part of the data model. |
+| Absence of `item_type` in subtype tables | A / B | My redesign | The final relational design includes `item_type` in each subtype so `(item_id, item_type)` can reference the matching row in `item` and ensure that an item is stored in the correct subtype table. |
+| Parent and poll relationships not enforced directly as foreign keys | A / B | My redesign | Some Hacker News comments and poll options may reference parent objects outside the selected 2024 slice. The final design therefore preserves the original source identifiers in `parent_id` and `poll_id` without requiring the referenced object to exist in the loaded database. |
 
-Source identifiers that may legitimately refer outside the 2024 slice are preserved without forced foreign-key constraints.
+### Final Design Rationale
 
-This keeps the schema consistent with the selected temporal slice without importing unrelated historical records.
+The review process helped separate ambiguities in the ER diagram from decisions that changed during implementation. The final schema keeps `item` as the common supertype, uses subtype tables for stories, comments, polls, and poll options, and enforces subtype membership through `(item_id, item_type)`.
+
+The diagram was also updated to reflect the final design by removing the earlier explicit `Has` and `Replies` relationships and by documenting the source-level parent identifiers used for comments and poll options.

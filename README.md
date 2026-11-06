@@ -5,32 +5,61 @@
 **Name:** Varshith Onteddu  
 **Program:** M.S. in Computer Science, University of Florida
 
+## Overview
+
+This repository contains the semester database project for COP 5725 using data from Hacker News.
+
+The project has progressed through:
+
+- relational schema design and ETL,
+- SQL querying,
+- advanced analytical SQL,
+- indexing and query optimization.
+
+The database supports analysis of discussion activity, user participation, story popularity, comment relationships, and poll behavior.
+
 ## Dataset
 
 **Dataset family:** Hacker News  
-**Selected slice:** Hacker News items created during the 2024 calendar year
+**Source period:** 2024
 
-The dataset includes:
+The original project used the full 2024 Hacker News slice. For Project 3, the loader uses a configurable row cap so a fresh database can be reproduced within the required time limit.
 
-- 297,592 stories
-- 3,117,744 comments
-- 41 polls
-- 540 poll options
-- 141,434 distinct known users
+The default configuration is:
 
-The project uses Hacker News data to support analysis of discussion activity, user participation, story popularity, comment activity, and poll behavior.
+```text
+MAX_ROWS=100000
+```
+
+This is a soft cap over the combined story and comment load. Polls and poll options are loaded for the full year because they are comparatively small.
+
+A fresh load with an empty local source cache produced:
+
+| Table | Rows |
+|---|---:|
+| `hn_user` | 22,376 |
+| `item` | 101,929 |
+| `story` | 7,886 |
+| `comment` | 93,462 |
+| `poll` | 41 |
+| `poll_option` | 540 |
+
+The fresh capped load completed in approximately **436.3 seconds (7.27 minutes)**.
+
+More information about the source data is available in [`data/source.md`](data/source.md).
 
 ## Scenario
 
 The database is designed for a moderation and trust-and-safety analysis scenario.
 
-A forum analysis team may want to understand:
+Example questions include:
 
-- which users contribute the most content,
-- which stories attract the most discussion,
-- how posting activity changes over time,
-- which comments refer to parents outside the selected data slice,
-- and how polls and poll options are used.
+- Which users contribute the most content?
+- Which stories attract the most discussion?
+- How does posting activity change over time?
+- Which comments reference parents outside the loaded slice?
+- How are polls and poll options used?
+- Which database access patterns benefit from indexes?
 
 ## Schema
 
@@ -43,7 +72,7 @@ The schema contains six relations:
 - `poll`
 - `poll_option`
 
-`item` is a common supertype for Hacker News content.
+`item` is the common supertype for Hacker News content.
 
 The following relations are subtypes of `item`:
 
@@ -52,45 +81,63 @@ The following relations are subtypes of `item`:
 - `poll`
 - `poll_option`
 
-Subtype membership is enforced using the pair:
+Subtype membership is enforced through:
 
 ```text
 (item_id, item_type)
 ```
 
-Each subtype references the matching row in `item`.
+Each subtype references its corresponding `item` row.
 
-The schema is designed to be at least Third Normal Form (3NF).
+The design is at least Third Normal Form (3NF).
 
-Some source relationships may point outside the selected 2024 slice. For this reason, `comment.parent_id` and `poll_option.poll_id` preserve the original Hacker News identifiers but are not enforced as foreign keys.
+Some Hacker News relationships may point outside the loaded time slice. Therefore, `comment.parent_id` and `poll_option.poll_id` preserve the original Hacker News identifiers rather than enforcing them as foreign keys.
+
+The ER diagram is stored in:
+
+```text
+er-diagram.png
+```
+
+Peer schema reconstruction feedback and design decisions are documented in [`schema.md`](schema.md).
 
 ## Environment Setup
 
-This project uses Python, `uv`, PostgreSQL, `psycopg`, and `requests`.
+The project uses:
 
-Install the project dependencies with:
+- Python
+- `uv`
+- PostgreSQL
+- `psycopg`
+- `requests`
+
+Install the dependencies:
 
 ```bash
 uv sync
 ```
 
-Create a `.env` file containing:
+Create the environment file:
 
-```text
-DATABASE_URL=postgresql://...
+```bash
+cp .env.example .env
 ```
 
-An example is provided in:
+Then edit `.env` and provide the PostgreSQL connection string.
+
+Example:
 
 ```text
-.env.example
+DATABASE_URL=postgresql://user:password@host:5432/database
+MAX_ROWS=100000
+FETCH_USERS=0
 ```
 
-The `.env` file itself should not be committed.
+Never commit `.env`.
 
 ## Loading the Database
 
-The PostgreSQL database can be recreated with:
+Load the database with:
 
 ```bash
 uv run --env-file .env load.py
@@ -98,158 +145,168 @@ uv run --env-file .env load.py
 
 The loader:
 
-1. runs `schema.sql`,
+1. recreates the schema,
 2. downloads or reuses cached Hacker News source data,
-3. normalizes the data,
-4. loads users and items,
+3. normalizes the source records,
+4. loads users and common item data,
 5. loads stories, comments, polls, and poll options,
-6. prints final row counts.
+6. prints table counts and runtime information.
 
-Downloaded source data is cached under:
+Downloaded data is cached under:
 
 ```text
 data/raw/
 ```
 
-This directory is excluded from Git because the full dataset is large.
+This directory is excluded from Git.
 
-## Source Samples
+### User profile enrichment
 
-Committed samples are stored under:
+The default Project 3 load prioritizes reproducibility and the approximately ten-minute loading limit.
 
-```text
-data/samples/
-```
+With `FETCH_USERS=0`, the loader does not make new Firebase user-profile requests. Existing cached profiles are reused when available; otherwise `about` and `karma` remain `NULL`.
 
-The sample files are:
+Set:
 
 ```text
-stories.csv
-comments.csv
-polls.csv
-poll_options.csv
-users.csv
+FETCH_USERS=1
 ```
 
-Large relations contain up to 1,000 rows. Smaller relations are included in full.
+to fetch missing Hacker News user profiles.
 
-More information about the source data is available in:
+## Project 1: Schema Design and SQL ETL
 
-```text
-data/source.md
-```
+Project 1 introduced the relational schema, loader, ER design, and stakeholder SQL queries.
 
-## Project 1 Queries
-
-Eight stakeholder queries are stored in:
+The original queries are stored under:
 
 ```text
 queries/
 ```
 
-Run all queries and regenerate the result CSV files with:
+Run them with:
 
 ```bash
 uv run --env-file .env run_queries.py
 ```
 
-The first 100 rows of each query result are saved under:
+Generated results are stored under:
 
 ```text
 queries/results/
 ```
 
-The queries include:
+Source samples are stored under:
 
-- multi-table joins,
-- aggregation with `GROUP BY`,
-- temporal analysis,
-- `LEFT JOIN`,
-- story and comment activity analysis,
-- user contribution analysis,
-- poll analysis.
+```text
+data/samples/
+```
 
-## Project 2 - Advanced SQL Analytics
+## Project 2: Advanced SQL Analytics
 
-Project 2 adds a set of analytical SQL queries over the 2024 Hacker News dataset using advanced SQL techniques including window functions, ranking, period-over-period analysis, cumulative distributions, CTE pipelines, recursive traversal, deduplication, and alternative query formulations.
+Project 2 added analytical SQL techniques including:
 
-The analytics include:
+- window functions,
+- ranking,
+- running totals,
+- period-over-period analysis,
+- cumulative distributions,
+- CTE pipelines,
+- recursive queries,
+- deduplication,
+- alternative query formulations.
 
-- monthly cumulative comment volume
-- top commenters by month
-- month-over-month comment changes
-- high-engagement story percentiles
-- comment-thread depth analysis
-- unusually high user activity
-- naive vs. window-function performance comparison
-- deduplication of repeated story URLs
-- poll majority analysis
-
-Run all analytics queries with:
+Run the analytics with:
 
 ```bash
 uv run --env-file .env analytics/run_queries.py
 ```
 
-Detailed query descriptions, sample results, observations, and the `EXPLAIN ANALYZE` comparison for the naive and window-function implementations are documented in [`analytics/README.md`](analytics/README.md).
+Detailed descriptions and observations are available in [`analytics/README.md`](analytics/README.md).
 
-## ER Diagram
+## Project 3: Indexing and Query Optimization
 
-The final ER diagram is stored as:
+Project 3 measures PostgreSQL query performance, identifies bottlenecks using `EXPLAIN (ANALYZE, BUFFERS, VERBOSE)`, tests indexing strategies, and compares repeated before/after measurements.
 
-```text
-er-diagram.png
-```
+The complete analysis is documented in [`tuning.md`](tuning.md).
 
-The diagram documents the `Item` supertype, its four subtypes, the user-author relationship, and the source-level parent identifiers used for comments and poll options.
+### Final indexes
 
-## Schema Review
+The final tuning changes add:
 
-Peer reconstruction feedback and the resulting design decisions are documented in:
+- `idx_comment_parent_id` on `comment(parent_id)`
+- `idx_item_created_at` on `item(created_at)`
 
-```text
-schema.md
-```
+### Largest benchmark improvements
 
-## AI and Collaboration
+| Query | Before warm median | After warm median |
+|---|---:|---:|
+| `b02-lookup-comments-by-parent` | 90.88 ms | 0.55 ms |
+| `b03-range-items-by-time` | 28.91 ms | 2.27 ms |
+| `b08-join-stories-items` | 33.34 ms | 8.94 ms |
 
-All outside assistance, including generative AI usage, is documented in:
+A BRIN index on `item(created_at)` was also tested. PostgreSQL used it, but the narrow six-hour range caused lossy page-range rechecks, making it slower than the B-tree implementation.
 
-```text
-COLLABORATORS.md
-```
+An index on `story(points)` was also tested. Although it reduced the query time, the table was already small and the absolute improvement was too small to justify keeping another index.
 
-## Project 0 Setup
+### Reproducing the Project 3 benchmark
 
-For Project 0, the project environment was initialized with Python, `uv`, DuckDB, pandas, and optional PostgreSQL support.
-
-The initial setup used:
+Start from an empty PostgreSQL database.
 
 ```bash
-uv init
-uv add duckdb pandas
-uv add requests
-uv add --optional postgres "psycopg[binary]"
+cp .env.example .env
 ```
 
-The original Project 0 sample-generation and environment-verification scripts were:
+Edit `.env`, then install dependencies:
 
 ```bash
-uv run setup/make_sample.py
-uv run setup/verify.py
+uv sync
 ```
 
-Project 1 now uses PostgreSQL as the primary database system, as described in the Environment Setup and Loading the Database sections above.
+Load the capped dataset:
 
-## Parquet and CSV
+```bash
+uv run --env-file .env load.py
+```
 
-Apache Parquet is a column-oriented binary file format designed for efficient storage and analytical queries. Unlike CSV, which stores data as plain-text rows and is easy for people and many programs to read directly, Parquet stores data in a compressed columnar representation and preserves data types more efficiently.
+Run the baseline:
 
-I would choose Parquet for larger datasets and analytical workloads where storage size and query performance are important. I would choose CSV for smaller datasets when simplicity, readability, and compatibility with many tools are more important.
+```bash
+uv run --env-file .env bench/benchmark.py before
+```
 
-## Semester Project Plan
+Export the environment variables for `psql`:
 
-I plan to use the 2024 Hacker News dataset throughout the semester to practice relational database design, SQL analysis, and database-backed data exploration.
+```bash
+set -a
+source .env
+set +a
+```
+
+Apply the tuning changes:
+
+```bash
+psql "$DATABASE_URL" -f schema-changes.sql
+```
+
+Run the tuned benchmark:
+
+```bash
+uv run --env-file .env bench/benchmark.py after
+```
+
+The generated benchmark results are stored under:
+
+```text
+bench/before/
+bench/after/
+```
+
+To undo the tuning changes:
+
+```bash
+psql "$DATABASE_URL" -f schema-changes-undo.sql
+```
 
 ## Repository Structure
 
@@ -258,30 +315,34 @@ I plan to use the 2024 Hacker News dataset throughout the semester to practice r
 ├── analytics/
 │   ├── README.md
 │   ├── run_queries.py
-│   ├── a01-running-totals.sql
-│   ├── a02-top-n-per-group.sql
-│   ├── a03-period-over-period.sql
-│   ├── a04-cumulative-distribution.sql
-│   ├── a05-recursive-hierarchy.sql
-│   ├── a06-cte-pipeline.sql
-│   ├── a07a-naive.sql
-│   ├── a07b-window.sql
-│   ├── a08-deduplication.sql
-│   └── a09-poll-majority-options.sql
+│   └── a01-...sql through a09-...sql
+├── bench/
+│   ├── benchmark.py
+│   ├── environment.sql
+│   ├── queries/
+│   ├── before/
+│   └── after/
 ├── data/
 │   ├── samples/
 │   └── source.md
 ├── queries/
-│   ├── results/
-│   └── 01_...sql through 08_...sql
+│   └── results/
 ├── reconstruction-review/
+├── .env.example
 ├── schema.sql
+├── schema-changes.sql
+├── schema-changes-undo.sql
 ├── schema.md
 ├── load.py
 ├── run_queries.py
 ├── make_samples.py
+├── tuning.md
 ├── er-diagram.png
 ├── COLLABORATORS.md
 ├── README.md
 └── pyproject.toml
 ```
+
+## AI and Collaboration
+
+Outside assistance, including generative AI usage, is documented in [`COLLABORATORS.md`](COLLABORATORS.md).

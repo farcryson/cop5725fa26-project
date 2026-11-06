@@ -1,0 +1,6 @@
+Index Scan using idx_comment_parent_id on public.comment  (cost=0.29..112.32 rows=411 width=385) (actual time=0.031..0.436 rows=419 loops=1)
+  Output: item_id, item_type, text, parent_id
+  Index Cond: (comment.parent_id = 38842975)
+  Buffers: shared hit=356
+Planning time: 0.159 ms
+Execution time: 0.518 ms

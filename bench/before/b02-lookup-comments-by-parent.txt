@@ -1,0 +1,7 @@
+Seq Scan on public.comment  (cost=0.00..6007.27 rows=495 width=388) (actual time=0.295..90.366 rows=419 loops=1)
+  Output: item_id, item_type, text, parent_id
+  Filter: (comment.parent_id = 38842975)
+  Rows Removed by Filter: 93043
+  Buffers: shared hit=128 read=4711
+Planning time: 0.129 ms
+Execution time: 90.569 ms

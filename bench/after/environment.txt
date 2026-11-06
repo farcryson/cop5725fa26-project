@@ -1,0 +1,39 @@
+client_os                         Windows-11-10.0.26200-SP0
+client_python                     3.14.2
+postgresql_version                PostgreSQL 9.6.24 on x86_64-pc-linux-gnu (Debian 9.6.24-1.pgdg90+1), compiled by gcc (Debian 6.3.0-18+deb9u1) 6.3.0 20170516, 64-bit
+database                          varshith_onteddu
+database_size                     71 MB
+server_started                    2026-11-05 17:09:54.745162+00
+autovacuum                        on
+default_statistics_target         100
+effective_cache_size              4GB
+effective_io_concurrency          1
+enable_bitmapscan                 on
+enable_indexscan                  on
+enable_seqscan                    on
+huge_pages                        try
+maintenance_work_mem              64MB
+max_connections                   100
+max_parallel_workers_per_gather   0
+max_worker_processes              8
+random_page_cost                  4
+seq_page_cost                     1
+server_version                    9.6.24
+shared_buffers                    128MB
+track_io_timing                   off
+work_mem                          4MB
+table:comment                     93462 rows, 44 MB, last analyze 2026-11-05 23:01:10.11911+00
+table:hn_user                     22376 rows, 1560 kB, last analyze 2026-11-05 23:01:09.874734+00
+table:item                        101929 rows, 16 MB, last analyze 2026-11-05 23:01:10.271661+00
+table:poll                        41 rows, 32 kB, last analyze 2026-11-05 23:01:09.919099+00
+table:poll_option                 540 rows, 112 kB, last analyze 2026-11-05 23:01:10.27668+00
+table:story                       7886 rows, 1616 kB, last analyze 2026-11-05 23:01:09.915516+00
+index:comment_pkey                comment, 3000 kB
+index:hn_user_pkey                hn_user, 624 kB
+index:idx_comment_parent_id       comment, 2064 kB
+index:idx_item_created_at         item, 2248 kB
+index:item_item_id_item_type_key  item, 4696 kB
+index:item_pkey                   item, 3192 kB
+index:poll_option_pkey            poll_option, 32 kB
+index:poll_pkey                   poll, 16 kB
+index:story_pkey                  story, 248 kB

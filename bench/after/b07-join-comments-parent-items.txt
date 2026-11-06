@@ -1,0 +1,12 @@
+Merge Join  (cost=186.48..13917.16 rows=93462 width=384) (actual time=3.407..284.998 rows=90158 loops=1)
+  Output: c.item_id, c.text, c.parent_id, i.item_type
+  Merge Cond: (c.parent_id = i.item_id)
+  Buffers: shared hit=105741
+  ->  Index Scan using idx_comment_parent_id on public.comment c  (cost=0.29..7946.74 rows=93462 width=377) (actual time=0.015..107.757 rows=93462 loops=1)
+        Output: c.item_id, c.item_type, c.text, c.parent_id
+        Buffers: shared hit=89875
+  ->  Index Scan using item_pkey on public.item i  (cost=0.29..4595.81 rows=101929 width=15) (actual time=0.010..75.748 rows=145164 loops=1)
+        Output: i.item_id, i.item_type, i.created_at, i.username
+        Buffers: shared hit=15866
+Planning time: 0.498 ms
+Execution time: 296.661 ms

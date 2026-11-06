@@ -1,0 +1,6 @@
+Index Scan using item_pkey on public.item  (cost=0.29..8.31 rows=1 width=32) (actual time=0.018..0.055 rows=1 loops=1)
+  Output: item_id, item_type, created_at, username
+  Index Cond: (item.item_id = 38828561)
+  Buffers: shared hit=3
+Planning time: 0.117 ms
+Execution time: 0.086 ms

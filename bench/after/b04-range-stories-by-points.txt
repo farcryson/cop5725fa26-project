@@ -1,0 +1,7 @@
+Seq Scan on public.story  (cost=0.00..285.29 rows=309 width=141) (actual time=0.029..2.441 rows=309 loops=1)
+  Output: item_id, item_type, num_comments, points, title, url
+  Filter: ((story.points >= 100) AND (story.points <= 250))
+  Rows Removed by Filter: 7577
+  Buffers: shared hit=167
+Planning time: 0.107 ms
+Execution time: 2.516 ms

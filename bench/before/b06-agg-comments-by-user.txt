@@ -1,0 +1,27 @@
+Sort  (cost=13686.31..13721.92 rows=14241 width=17) (actual time=422.082..426.518 rows=20701 loops=1)
+  Output: i.username, (count(c.item_id))
+  Sort Key: (count(c.item_id)) DESC
+  Sort Method: quicksort  Memory: 2129kB
+  Buffers: shared hit=1264 read=4389, temp read=417 written=415
+  ->  HashAggregate  (cost=12561.44..12703.85 rows=14241 width=17) (actual time=398.654..407.891 rows=20701 loops=1)
+        Output: i.username, count(c.item_id)
+        Group Key: i.username
+        Buffers: shared hit=1264 read=4389, temp read=417 written=415
+        ->  Hash Join  (cost=3705.40..12094.12 rows=93462 width=17) (actual time=96.962..315.477 rows=93461 loops=1)
+              Output: i.username, c.item_id
+              Hash Cond: (c.item_id = i.item_id)
+              Buffers: shared hit=1264 read=4389, temp read=417 written=415
+              ->  Seq Scan on public.comment c  (cost=0.00..5773.62 rows=93462 width=8) (actual time=0.078..97.964 rows=93462 loops=1)
+                    Output: c.item_id
+                    Buffers: shared hit=450 read=4389
+              ->  Hash  (cost=1833.29..1833.29 rows=101929 width=17) (actual time=96.204..96.204 rows=101928 loops=1)
+                    Output: i.username, i.item_id
+                    Buckets: 65536  Batches: 2  Memory Usage: 3144kB
+                    Buffers: shared hit=814, temp written=254
+                    ->  Seq Scan on public.item i  (cost=0.00..1833.29 rows=101929 width=17) (actual time=0.023..41.340 rows=101928 loops=1)
+                          Output: i.username, i.item_id
+                          Filter: (i.username IS NOT NULL)
+                          Rows Removed by Filter: 1
+                          Buffers: shared hit=814
+Planning time: 0.541 ms
+Execution time: 429.575 ms

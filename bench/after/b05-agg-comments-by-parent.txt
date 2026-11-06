@@ -1,0 +1,14 @@
+Sort  (cost=9115.85..9200.20 rows=33739 width=16) (actual time=154.562..164.088 rows=48572 loops=1)
+  Output: parent_id, (count(*))
+  Sort Key: (count(*)) DESC
+  Sort Method: quicksort  Memory: 3643kB
+  Buffers: shared hit=4839
+  ->  HashAggregate  (cost=6240.93..6578.32 rows=33739 width=16) (actual time=103.388..128.013 rows=48572 loops=1)
+        Output: parent_id, count(*)
+        Group Key: comment.parent_id
+        Buffers: shared hit=4839
+        ->  Seq Scan on public.comment  (cost=0.00..5773.62 rows=93462 width=8) (actual time=0.028..32.732 rows=93462 loops=1)
+              Output: item_id, item_type, text, parent_id
+              Buffers: shared hit=4839
+Planning time: 0.195 ms
+Execution time: 170.776 ms

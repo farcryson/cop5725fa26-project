@@ -1,0 +1,9 @@
+query,runs,cold_execution_ms,warm_median_execution_ms
+b01-lookup-item-by-id,5,0.23,0.05
+b02-lookup-comments-by-parent,5,97.21,90.88
+b03-range-items-by-time,5,48.49,28.91
+b04-range-stories-by-points,5,7.86,2.52
+b05-agg-comments-by-parent,5,255.89,237.96
+b06-agg-comments-by-user,5,448.53,425.31
+b07-join-comments-parent-items,5,486.70,466.45
+b08-join-stories-items,5,34.99,33.34

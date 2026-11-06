@@ -1,0 +1,16 @@
+Hash Join  (cost=3605.40..20472.12 rows=93462 width=387) (actual time=96.476..468.649 rows=90158 loops=1)
+  Output: c.item_id, c.text, c.parent_id, i.item_type
+  Hash Cond: (c.parent_id = i.item_id)
+  Buffers: shared hit=1424 read=4229, temp read=2341 written=2339
+  ->  Seq Scan on public.comment c  (cost=0.00..5773.62 rows=93462 width=380) (actual time=0.110..115.445 rows=93462 loops=1)
+        Output: c.item_id, c.text, c.parent_id
+        Buffers: shared hit=610 read=4229
+  ->  Hash  (cost=1833.29..1833.29 rows=101929 width=15) (actual time=96.137..96.137 rows=101929 loops=1)
+        Output: i.item_type, i.item_id
+        Buckets: 131072  Batches: 2  Memory Usage: 3422kB
+        Buffers: shared hit=814, temp written=224
+        ->  Seq Scan on public.item i  (cost=0.00..1833.29 rows=101929 width=15) (actual time=0.025..38.113 rows=101929 loops=1)
+              Output: i.item_type, i.item_id
+              Buffers: shared hit=814
+Planning time: 0.442 ms
+Execution time: 484.870 ms

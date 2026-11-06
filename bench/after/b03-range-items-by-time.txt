@@ -1,0 +1,10 @@
+Bitmap Heap Scan on public.item  (cost=84.36..956.99 rows=3909 width=32) (actual time=0.767..1.802 rows=4036 loops=1)
+  Output: item_id, item_type, created_at, username
+  Recheck Cond: ((item.created_at >= '2024-01-09 12:00:00+00'::timestamp with time zone) AND (item.created_at < '2024-01-09 18:00:00+00'::timestamp with time zone))
+  Heap Blocks: exact=34
+  Buffers: shared hit=47
+  ->  Bitmap Index Scan on idx_item_created_at  (cost=0.00..83.38 rows=3909 width=0) (actual time=0.746..0.746 rows=4036 loops=1)
+        Index Cond: ((item.created_at >= '2024-01-09 12:00:00+00'::timestamp with time zone) AND (item.created_at < '2024-01-09 18:00:00+00'::timestamp with time zone))
+        Buffers: shared hit=13
+Planning time: 0.192 ms
+Execution time: 2.366 ms
