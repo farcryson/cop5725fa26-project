@@ -1,0 +1,401 @@
+item_id,item_type,num_comments,points,title,url
+38828594,story,132,210,Stuff we figured out about AI in 2023,https://simonwillison.net/2023/Dec/31/ai-in-2023/
+38828619,story,23,116,Nim on a Real-Time Operating System: Apache NuttX RTOS and Ox64 BL808 SBC,https://lupyuen.codeberg.page/articles/nim.html
+38828682,story,98,184,Ask HN: What software/tech blogs/magazines should I be reading in 2024?,\N
+38828804,story,70,123,I Vote on Plagiarism Cases at Harvard College. Gay's Getting Off Easy,https://www.thecrimson.com/article/2023/12/31/honor-council-member-gay/
+38829448,story,78,335,"Meshtastic: An open source, off-grid, decentralized, mesh network",https://meshtastic.org/
+38829772,story,71,230,Using a Markov chain to generate readable nonsense with 20 lines of Python,https://benhoyt.com/writings/markov-chain/
+38829786,story,58,150,Beginner dev looks at how YouTube sends videos,https://vincentsg.dev/dec31?
+38829845,story,273,393,"27 years ago, Steve Jobs said the best employees focus on content, not process",https://www.inc.com/jeff-haden/27-years-ago-steve-jobs-said-best-employees-focus-on-content-not-process-workplace-research-shows-he-was-right.html
+38830091,story,267,196,Writing books remains a tough way to make a living,https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/93301-author-incomes-post-small-gains.html
+38830132,story,133,387,DaedalOS – Desktop environment in the browser,https://dustinbrett.com/
+38830194,story,138,196,Git Things,https://matklad.github.io/2023/12/31/git-things.html#Git-Things
+38830223,story,129,204,Steamboat Willie [video],https://www.youtube.com/watch?v=hmzO--ox7X0
+38830264,story,188,403,Disney's earliest Mickey Mouse enters public domain as US copyright expires,https://www.bbc.com/news/entertainment-arts-67833411
+38830281,story,64,273,"Magnitude 7.6 earthquake strikes Japan, tsunami warning issued for Ishikawa",https://www3.nhk.or.jp/nhkworld/en/news/20240101_15/
+38830673,story,173,234,"Web browser as GUI, with your preferred language in the backend",https://github.com/webui-dev/webui
+38830687,story,29,154,Show HN: Durdraw – a modern ANSI art editor for modern Unix terminals,https://github.com/cmang/durdraw
+38830782,story,247,338,Fixing annoying blue standby lights,https://www.fullcircuit.com/blog/fixing-annoying-blue-standby-lights
+38831083,story,89,103,Orange Site Hit,https://blog.davep.org/2024/01/01/oshit.html
+38831119,story,50,108,The fresh start effect,https://lars.yencken.org/fresh-start-effect
+38831219,story,153,701,Standard Ebooks,https://standardebooks.org/
+38831446,story,221,695,Procrastination is connected to perfectionism,https://solvingprocrastination.com/perfectionism/
+38831991,story,168,151,Subject-First Commit Messages,https://github.com/aaronjensen/software-development/blob/master/commit-messages.md
+38832257,story,54,135,"Show HN: Page Replica – Tool for Web Scraping, Prerendering, and SEO Boost",https://github.com/html5-ninja/page-replica
+38832317,story,192,399,OpenVoice: Versatile Instant Voice Cloning,https://arxiv.org/abs/2312.01479
+38832959,story,248,846,"Tom Scott: After ten years, it's time to stop making videos [video]",https://www.youtube.com/watch?v=7DKv5H5Frt0
+38833208,story,38,172,Happy Public Domain Day,https://publicdomainreview.org/blog/2024/01/public-domain-day-2024/
+38833325,story,128,451,All DMCA Notices Filed Against TorrentFreak in 2023 Were Bogus,https://torrentfreak.com/all-dmca-notices-filed-against-torrentfreak-in-2023-were-bogus-240101/
+38833497,story,240,349,Woman with rectifier and electric car (1912),https://nyheritage.contentdm.oclc.org/digital/collection/p16694coll20/id/35/
+38833609,story,46,128,"Fish shell 3.7.0 released, the last release branch before the full Rust rewrite",https://github.com/fish-shell/fish-shell/releases/tag/3.7.0
+38833658,story,103,478,A* tricks for videogame path finding,https://timmastny.com/blog/a-star-tricks-for-videogame-path-finding/
+38833747,story,83,317,Writing a TrueType font renderer,https://axleos.com/writing-a-truetype-font-renderer/
+38833881,story,40,128,2024's public domain is a banger,https://pluralistic.net/2023/12/20/em-oh-you-ess-ee/
+38834244,story,154,450,"Mathematical Introduction to Deep Learning: Methods, Implementations, and Theory",https://arxiv.org/abs/2310.20360
+38834780,story,30,102,Displaying Content as a Graph,https://thisisimportant.net/posts/content-as-a-graph/
+38834895,story,76,169,"PyPy has moved to Git, GitHub",https://www.pypy.org/posts/2023/12/pypy-moved-to-git-github.html
+38835345,story,89,239,uBlacklist: Blocks specific sites from appearing in Google search results,https://github.com/iorate/ublacklist
+38835419,story,122,193,NERV Disaster Prevention,https://nerv.app/en/
+38835435,story,3,104,EFF Year in Review: Google's Corporate Paternalism in the Browser,https://www.eff.org/deeplinks/2023/12/year-review-googles-corporate-paternalism-browser
+38835845,story,46,130,Fireworks likely caused water contamination at Mount Rushmore (2016),https://www.usgs.gov/news/national-news-release/fireworks-likely-caused-water-contamination-mount-rushmore
+38836437,story,34,108,Calculating Logarithms by Hand (2010) [pdf],https://fiziko.bureau42.com/teaching_tidbits/manual_logarithms.pdf
+38836550,story,160,133,"E621, Pornhub, and others block North Carolina residents",https://www.foxcarolina.com/2023/12/29/major-pornographic-blocks-users-nc-response-new-law/
+38837888,story,400,292,"We Could Fix Everything, We Just Don't",https://erikmcclure.com/blog/we-could-fix-everything-we-just-dont/
+38838198,story,55,137,How to forget what you read,https://ckarchive.com/b/68ueh8hk25687hkq88gqmtzope0kk
+38838531,story,181,233,New Ultra Fast Lossless Audio Codec (HALAC),"https://hydrogenaud.io/index.php/topic,125248.0.html?PHPSESSID=su12fvq4ar7cordpr8p1uoa7p0"
+38838723,story,47,194,Hiew Hex Editor,https://lock.cmpxchg8b.com/hiew.html
+38838944,story,205,295,50 Algorithms Every Programmer Should Know (Second Edition),https://www.oreilly.com/library/view/50-algorithms-every/9781803247762/
+38838946,story,69,232,Show HN: I built an open source web calendar inspired by the Google calendar,https://schedule-x.dev/demos/calendar
+38839088,story,253,185,Eating fewer calories can ward off ageing,https://www.economist.com/technology-quarterly/2023/09/25/eating-fewer-calories-can-ward-off-ageing
+38839436,story,192,125,Blueprint health protocol,https://protocol.bryanjohnson.com/
+38839506,story,44,266,What I've learned about flow fields so far,https://damoonrashidi.me/articles/flow-field-methods
+38839652,story,304,426,Salim Kara stole $2M in coins with a magnet and a car antenna (2022),https://www.nofreelunch.co.uk/blog/salim-kara-lrt-scam/
+38839763,story,90,230,The funny rules of SpamAssassin in 2023,https://updown.io/blog/the-funny-rules-of-spamassassin-in-2023
+38839885,story,1,182,Japan Airlines plane catches fire while landing at Tokyo airport runway,https://www.mirror.co.uk/news/world-news/breaking-plane-catches-fire-taking-31786520
+38840339,story,150,132,"Elizabeth line testing ways of banishing its ""ghosts in the walls""",https://www.ianvisits.co.uk/articles/elizabeth-line-testing-ways-of-banishing-its-ghosts-in-the-walls-68642/
+38840614,story,75,165,Notes on the Ivory Coast,https://mattlakeman.org/2024/01/01/notes-on-the-ivory-coast/
+38840626,story,288,461,LLMs and Programming in the first days of 2024,http://antirez.com/news/140
+38841080,story,183,686,"After 34 years, someone beat Tetris [video]",https://www.youtube.com/watch?v=GuJ5UuknsHU
+38841328,story,79,265,A new approach to local multiplayer / splitscreen perspective with raytracing,https://ph3at.github.io/posts/Ray-Coop-Camera/
+38841708,story,492,216,JAL A359 at Tokyo collided with Coast Guard DH8C on runway and burst into flames,http://avherald.com/h?article=5132b9fe
+38841727,story,56,171,Introduction to Plan 9,http://fqa.9front.org/fqa0.html
+38842079,story,79,133,An untold story of LSD psychotherapy in communist Czechoslovakia,https://thereader.mitpress.mit.edu/an-untold-story-of-lsd-psychotherapy-in-communist-czechoslovakia/
+38842116,story,98,156,A new blog for 2024,https://chrisnicholas.dev/blog/a-new-blog-for-2024
+38842571,story,78,220,Thomas Cochrane,https://sergey.substack.com/p/thomas-cochrane
+38842703,story,31,157,The Infinite/Eternal Jukebox has been revived,https://jukebox.davi.gq/jukebox_search.html
+38842788,story,168,164,Japan Goes All In: Copyright Doesn't Apply to AI Training,https://www.biia.com/japan-goes-all-in-copyright-doesnt-apply-to-ai-training/
+38842975,story,454,152,Ask HN: Who wants to be hired? (January 2024),\N
+38842977,story,480,405,Ask HN: Who is hiring? (January 2024),\N
+38843388,story,287,335,A Canadian payroll dependency chart,https://www.daemonology.net/blog/2023-12-31-Canadian-payroll-dependency-chart.html
+38844117,story,56,171,Double encryption: Analyzing the NSA/GCHQ arguments against hybrids,https://blog.cr.yp.to/20240102-hybrid.html
+38844274,story,138,614,Do It Yourself Blind Repair,https://fixmyblinds.com/
+38844943,story,84,357,How to do OCR on a Mac using the CLI or just Python,https://blog.greg.technology/2024/01/02/how-do-you-ocr-on-a-mac.html
+38845059,story,40,212,Building a self-contained game in C# under 2 kilobytes,https://migeel.sk/blog/2024/01/02/building-a-self-contained-game-in-csharp-under-2-kilobytes/
+38845461,story,137,205,"First do it, then do it right, then do it better",https://twitter.com/addyosmani/status/1739052802314539371
+38845510,story,230,1790,1D Pac-Man,https://abagames.github.io/crisp-game-lib-11-games/?pakupaku
+38845650,story,106,132,Show HN: Better Seater – Wedding seating chart optimizer,https://seater.steam-oven.net/
+38845878,story,121,371,AI generated security reports about curl,https://daniel.haxx.se/blog/2024/01/02/the-i-in-llm-stands-for-intelligence/
+38847581,story,138,198,A simulation of me: fine-tuning an LLM on 240k text messages,https://edwarddonner.com/2024/01/02/fine-tuning-an-llm-on-240k-text-messages/
+38847613,story,174,599,Show HN: Resurrecting the Dillo browser,https://dillo-browser.github.io/
+38847719,story,359,300,Browsers are the most likely disruptor of the mobile duopoly,https://infrequently.org/2024/01/the-web-is-the-app-store/
+38848045,story,166,186,Give Us Something to Look At: Why ornament matters in architecture,https://theamericanscholar.org/give-us-something-to-look-at/
+38848973,story,163,469,Ants recognise infected wounds and treat them with antibiotics,https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/ant-antibiotics/
+38849580,story,292,384,"With revenue declining, Mozilla CEO gets a 20% raise",https://www.theregister.com/2024/01/02/mozilla_in_2024_ai_privacy/
+38850202,story,183,287,Sieve is simpler than LRU,https://cachemon.github.io/SIEVE-website/blog/2023/12/17/sieve-is-simpler-than-lru/
+38850400,story,20,128,GCC Specs: An Introduction,https://wozniak.ca/blog/2024/01/02/1/index.html
+38850651,story,186,163,Benchmarking 20 programming languages on N-queens and matrix multiplication,https://github.com/attractivechaos/plb2
+38851051,story,257,536,Software engineering salaries come from one of three budgets,https://swizec.com/blog/the-3-budgets/
+38851337,story,350,482,The One Billion Row Challenge,https://www.morling.dev/blog/one-billion-row-challenge/
+38851642,story,117,156,Terminal Smooth Scrolling,https://flak.tedunangst.com/post/terminal-smooth-scrolling
+38851699,story,83,120,Emacs commands I got by with for years,https://macadie.info/2023/12/30/emacs-commands-i-got-by-with-for-years/
+38851740,story,305,302,Cross-platform Rust rewrite of the GNU coreutils,https://github.com/uutils/coreutils
+38852142,story,104,164,Farmland practices are driving bird population decline across Europe (2023),https://doi.org/10.1073/pnas.2216573120
+38852360,story,351,745,Maestro: A Linux-compatible kernel in Rust,https://blog.lenot.re/a/introduction
+38852534,story,58,147,Making the Micropipette,https://press.asimov.com/resources/making-the-micropipette
+38852580,story,111,153,UK 2022 rail station flow images,https://github.com/anisotropi4/kingfisher/blob/main/station.md
+38853058,story,200,325,Bitwarden Heist – How to break into password vaults without using passwords,https://blog.redteam-pentesting.de/2024/bitwarden-heist/
+38853087,story,66,145,Organ pipe physics,https://www.modartt.com/organteq_physical_modeling
+38853118,story,199,127,Reasons to grow and keep big muscles,https://todaypurpose.com/posts/big-muscles/
+38853406,story,81,149,OpenBSD Workstation Hardening,https://dataswamp.org/~solene/2023-12-31-hardened-openbsd-workstation.html
+38853706,story,318,729,Possible Meissner effect near room temperature: copper-substituted lead apatite,https://arxiv.org/abs/2401.00999
+38853877,story,345,244,Linux hits nearly 4% desktop user share on Statcounter,https://www.gamingonlinux.com/2024/01/linux-hits-nearly-4-desktop-user-share-on-statcounter/
+38854596,story,83,424,"Making small games, which is fun in itself",https://abagames.github.io/joys-of-small-game-development-en/fun_to_make_small_games.html
+38855337,story,112,474,Show HN: FrameOS – operating system for single function smart frames,https://frameos.net/
+38855427,story,410,207,U.S. cities opt to ditch their off-street parking minimums,https://www.npr.org/2024/01/02/1221366173/u-s-cities-drop-parking-space-minimums-development
+38855621,story,160,121,Xerox to cut 15% of its workforce,https://www.cnbc.com/2024/01/03/xerox-layoffs-company-to-cut-15percent-of-workforce.html
+38856412,story,368,261,23andMe tells victims it's their fault that their data was breached,https://techcrunch.com/2024/01/03/23andme-tells-victims-its-their-fault-that-their-data-was-breached/
+38856515,story,99,155,Block cookie banners on Firefox,https://support.mozilla.org/en-US/kb/cookie-banner-reduction
+38856559,story,70,252,Container2wasm: Convert Containers to WASM Blobs,https://github.com/ktock/container2wasm
+38856586,story,2127,370,Fewer people are buying electric cars in the US,https://www.businessinsider.com/electric-car-ev-sales-prices-problem-transportation-2024-1
+38856696,story,98,193,C and C++ Hot-Reload/Live Coding,https://liveplusplus.tech/
+38856751,story,112,131,Are roads the biggest driver of ecological destruction?,https://ryanblakeley.net/p/are-roads-the-biggest-driver-of-ecological
+38856999,story,129,357,"Show HN: Ambiphone, no-nonsense ambient music and white noise",https://ambiph.one?hn
+38857396,story,156,280,The drive stats of Backblaze storage pods,https://www.backblaze.com/blog/the-drive-stats-of-backblaze-storage-pods/
+38858012,story,403,1902,Niklaus Wirth has died,https://twitter.com/Bertrand_Meyer/status/1742613897675178347
+38858075,story,374,355,Ask HN: Any felons successfully found IT work post-release?,\N
+38858369,story,56,129,Show HN: A Who is Hiring app with AI filters,https://bernawil.github.io/hn-who-is-hiring/
+38858500,story,46,123,Someone was breaking into Orange Spain RIPE account (and break their /12),https://benjojo.co.uk/u/benjojo/h/r1zj333N4L6cF7P1xv
+38859749,story,37,237,TinyGPT-V: Efficient Multimodal Large Language Model via Small Backbones,https://github.com/DLYuanGod/TinyGPT-V
+38859976,story,137,470,Understand how transformers work by demystifying the math behind them,https://osanseviero.github.io/hackerllama/blog/posts/random_transformer/
+38861034,story,164,230,The Curious Case of MD5,https://katelynsills.com/law/the-curious-case-of-md5/
+38861271,story,158,185,Airtable acquires Airplane,https://www.airplane.dev/blog/airtable
+38861467,story,55,273,Think more about what to focus on,https://www.henrikkarlsson.xyz/p/multi-armed-bandit
+38862106,story,292,300,"SpaceX Illegally Fired Workers Critical of Musk, Federal Agency Says",https://www.nytimes.com/2024/01/03/business/spacex-elon-musk-nlrb-workers.html
+38862848,story,116,212,"Lilygo T-Deck: 2.8-inch IPS LCD display, mini keyboard, and ESP32 processor",https://www.lilygo.cc/products/t-deck
+38863339,story,33,187,A Science of Concurrent Programs [pdf],https://lamport.azurewebsites.net/tla/science.pdf
+38863817,story,186,338,Cleaning up my 200GB iCloud with some JavaScript,https://andykong.org/blog/icloudconfusion
+38863933,story,54,133,NetSurf Web Browser,https://www.netsurf-browser.org/
+38865079,story,113,222,"""Anna's Archive"" blocked following publishers' complaint",https://torrentfreak.com/silenzio-annas-archive-shadow-library-blocked-following-publishers-complaint-240104/
+38865329,story,51,175,Whistleblower Aid,https://whistlebloweraid.org/
+38865416,story,12,177,Software Technical Writing: A Guidebook [pdf],https://jamesg.blog/book.pdf
+38865472,story,122,205,Internet Sacred Text Archive,https://sacred-texts.com/
+38865518,story,264,395,Power over fiber,https://chaos.social/@f4grx/111697027153656114
+38865865,story,102,168,Human sperm cooperate on the competitive pathway to fertilization: study,https://nautil.us/what-you-dont-know-about-sperm-482001/
+38865924,story,117,141,30cm worm fossil more than half a billion years old discovered in Greenland,https://www.bristol.ac.uk/news/2024/january/giant-worm-fossils-.html
+38866170,story,378,740,9 years of Apple text editor solo dev,https://papereditor.app/dev
+38866256,story,184,282,AI and satellite imagery reveals expanding footprint of human activity at sea,https://globalfishingwatch.org/press-release/new-research-harnesses-ai-and-satellite-imagery-to-reveal-the-expanding-footprint-of-human-activity-at-sea/
+38866622,story,72,143,Origins of J,https://github.com/kelas/ooj
+38867708,story,152,168,"Best Pens for 2024: Gel, Ballpoint, Rollerball, and Fountain Pens",https://www.jetpens.com/blog/The-44-Best-Pens-for-2024-Gel-Ballpoint-Rollerball-and-Fountain-Pens/pt/974
+38868095,story,106,109,SpaceX launches first phone service satellites,https://www.theguardian.com/science/2024/jan/03/spacex-elon-musk-phone-starlink-satellites
+38868115,story,61,320,Iggy.rs – building message streaming in Rust,https://blog.iggy.rs/posts/building-message-streaming-in-rust/
+38868185,story,101,293,Launch HN: Rosebud (YC S19) – Turn game descriptions into browser games,\N
+38868265,story,103,292,AMD's 22 year old GPUs are still getting updates,https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/26816
+38868610,story,92,107,How Open ID Connect Works,https://blog.digger.dev/how-open-id-connect-works-illustrated/
+38869127,story,89,131,InVision design collaboration services shutdown,https://www.invisionapp.com/inside-design/invision-design-collaboration-services-shutdown/
+38869138,story,242,234,Jobs you're applying to might not be real,https://www.marketplace.org/2024/01/03/those-jobs-youre-applying-to-they-might-not-be-real/
+38869235,story,125,686,Sit.,https://sonnet.io/posts/sit/
+38869366,story,40,346,"Project Oberon: Design of an operating system, a compiler, and a computer [pdf]",https://people.inf.ethz.ch/wirth/ProjectOberon/PO.System.pdf
+38869672,story,56,154,Show HN: Bring phone calls into the browser (SIP-to-WebRTC),https://github.com/pion/example-webrtc-applications/tree/master/sip-to-webrtc
+38870184,story,80,170,Making the web fun again (2013),https://blog.neocities.org/blog/2013/05/28/making-the-web-fun-again
+38870207,story,55,170,Audio2Photoreal,https://github.com/facebookresearch/audio2photoreal
+38870351,story,94,180,AMD proposes an FPGA subsystem user-space interface for Linux,https://www.phoronix.com/news/FPGA-User-Space-Interface-AMD
+38870727,story,162,215,Cold showers on overhyped topics (2017),https://github.com/hwayne/awesome-cold-showers
+38871086,story,61,212,"Niklaus Wirth, 1934-2024: Geek For Life",https://tidyfirst.substack.com/p/niklaus-wirth-1934-2024
+38871295,story,127,428,Nestflix,https://nestflix.fun/
+38871952,story,269,204,Minimum Wage Clock,https://moonbase.lgbt/blog/minimum-wage-clock/
+38871987,story,542,953,Clicks – Physical keyboard for iPhone,https://www.clicks.tech/
+38872325,story,324,230,"Bad scientific code beats code following ""best practices"" (2014)",https://yosefk.com/blog/why-bad-scientific-code-beats-code-following-best-practices.html
+38872362,story,689,642,"Go: What we got right, what we got wrong",https://commandcenter.blogspot.com/2024/01/what-we-got-right-what-we-got-wrong.html
+38873216,story,215,132,How Gyms Make Money (2015),https://medium.com/bull-market/sweaty-january-and-how-gyms-make-money-7d682ff5eeaf
+38873810,story,193,289,WPA3 Enterprise 192-bit mode at home,https://smallstep.com/blog/home-network-eap-tls-wifi/
+38873878,story,205,173,"Google illegally refusing to bargain with employee union, says NLRB",https://www.theregister.com/2024/01/04/google_illegally_refusing_to_bargain/
+38874885,story,21,256,SIMD in Pure Python,https://www.da.vidbuchanan.co.uk/blog/python-swar.html
+38875318,story,106,161,Modern Java/JVM Build Practices,https://github.com/binkley/modern-java-practices
+38875399,story,430,320,How Australia’s ‘Bluey’ conquered children’s entertainment,https://www.ft.com/content/0a3c9806-8b0f-4cca-a4e5-e1e6dd6d395b
+38875422,story,142,387,Don't pass structs bigger than 16 bytes on AMD64,https://gist.github.com/FeepingCreature/5dff669aad380a123b15659e195fb96c
+38875542,story,53,205,WebRTC for the Curious (2020),https://webrtcforthecurious.com/
+38875551,story,52,259,"Apple's classic Pascal poster, remade as a vector image [pdf]",http://www.danamania.com/print/Apple%20Pascal%20Poster/PascalPosterV3%20A1.pdf
+38875794,story,118,295,Rue de l'Avenir,https://en.wikipedia.org/wiki/Rue_de_l%27Avenir
+38876560,story,55,142,Paradise Lost (1667),https://milton.host.dartmouth.edu/reading_room/pl/book_1/text.shtml
+38876707,story,219,758,Show HN: I made a tool to compare time zones,https://time.fyi/timezones
+38876863,story,27,226,CellLVM: A proof-of-concept LLVM to Excel spreadsheet compiler,https://belkadan.com/blog/2023/12/CellLVM/
+38876991,story,2,132,Learning Regular Languages with L* Algorithm,https://rahul.gopinath.org/post/2024/01/04/lstar-learning-regular-languages/
+38877164,story,52,196,DIY Book Scanner,https://www.diybookscanner.org/en/index.html
+38877321,story,211,342,YouTube demonetizes public domain 'Steamboat Willie' video after copyright claim,https://mashable.com/article/youtube-demontizes-public-domain-steamboat-willie-disney-copyright-claim
+38877423,story,288,1051,An app can be a home-cooked meal (2020),https://www.robinsloan.com/notes/home-cooked-app/
+38878587,story,218,220,"June 30th, 2024, will bring the End of Life (EOL) of CentOS Linux (2023)",https://www.redhat.com/en/blog/fastest-road-centos-linux-red-hat-enterprise-linux
+38878640,story,171,159,Everything will be alright in Iceland,https://memoirsandrambles.substack.com/p/everything-will-be-alright-in-iceland
+38878683,story,210,328,Consumer Reports finds 'widespread' presence of plastics in food,https://www.reuters.com/business/healthcare-pharmaceuticals/consumer-reports-finds-widespread-presence-plastics-food-2024-01-04/
+38878779,story,66,148,Duty to Document (2023),https://nicolasbouliane.com/blog/duty-to-document
+38878830,story,82,153,Archiving Steam games for fun and profit,https://lorendb.dev/posts/archiving-steam-games-for-fun-and-profit/
+38880713,story,119,228,Facebook incorrectly reports personal blog to DigitalOcean for phishing,https://social.lol/@robb/111704215593992932
+38881204,story,435,303,Fired comedian ordered to get day job back after jokes ruled 'simply funny',https://www.vice.com/en/article/m7b4nq/fired-comedian-ordered-to-get-day-job-back-after-jokes-ruled-simply-funny
+38881416,story,71,155,We don't need a DAC on the ESP32-S3,https://atomic14.substack.com/p/esp32-s3-no-dac
+38881839,story,247,133,Copilot key will eventually be required in new PC keyboards,https://arstechnica.com/gadgets/2024/01/ai-comes-for-your-pcs-keyboard-as-microsoft-adds-dedicated-copilot-key/
+38881981,story,242,585,"Zeiss's ""Holocam"" turns glass windows into cameras",https://www.digitalcameraworld.com/news/this-holographic-camera-turns-any-window-into-an-invisible-camera
+38882119,story,46,132,Choosing what to read,https://tratt.net/laurie/blog/2024/choosing_what_to_read.html
+38882358,story,481,562,Boeing wants FAA to exempt MAX 7 from safety rules to get it in the air,https://www.seattletimes.com/business/boeing-aerospace/boeing-wants-faa-to-exempt-max-7-from-safety-rules-to-get-it-in-the-air/
+38882526,story,85,183,Harlequin: SQL IDE for Your Terminal,https://github.com/tconbeer/harlequin
+38882726,story,49,181,Best 7B LLM on leaderboards made by an amateur following a medium tutorial,https://huggingface.co/CultriX/MistralTrix-v1
+38883094,story,30,157,SSH-Snake: Automated SSH-Based Network Traversal,https://github.com/MegaManSec/SSH-Snake
+38883213,story,220,170,"In Europe, trains are full, and more are on the way",https://www.nytimes.com/2024/01/04/travel/europe-new-trains.html
+38883393,story,338,273,U.S. moves closer to filing antitrust case against Apple,https://www.nytimes.com/2024/01/05/technology/antitrust-apple-lawsuit-us.html
+38883408,story,128,198,Hard disk LEDs and noisy machines,https://blogsystem5.substack.com/p/hard-disk-leds-and-noisy-machines
+38884517,story,77,147,Apple Rejects the Hey Calendar from Their App Store,https://world.hey.com/dhh/apple-rejects-the-hey-calendar-from-their-app-store-4316dc03
+38884741,story,166,133,M3 CPU cores have become more versatile,https://eclecticlight.co/2024/01/05/m3-cpu-cores-have-become-more-versatile/
+38885054,story,44,143,TinyLlama: An Open-Source Small Language Model,https://arxiv.org/abs/2401.02385
+38885567,story,171,168,Dennis Ritchie on the priorities of && || vs. == etc. (1982),https://www.lysator.liu.se/c/dmr-on-or.html
+38885744,story,140,147,Revitalizing US Navy Shipbuilding,https://austinvernon.site/blog/navyshipbuilding.html
+38885758,story,62,166,Looo.lol – a binary math site,https://looo.lol/
+38886030,story,203,1033,Fixing Macs door to door,https://matduggan.com/fixing-macs-door-to-door/
+38886718,story,89,195,Teaching C (2016),https://blog.regehr.org/archives/1393
+38886915,story,81,289,Carta doing unsolicited tender offer outreach to their customers' investors,https://twitter.com/karrisaarinen/status/1743398553500971331
+38886935,story,26,95,The perils and pleasures of bartending in Antarctica (2017),https://www.atlasobscura.com/articles/bartender-antarctica-south-pole
+38887531,story,78,149,"Nitro: A fast, lightweight inference server with OpenAI-Compatible API",https://nitro.jan.ai/
+38887840,story,359,291,Alaska Airlines 737 Max makes emergency landing due to depressurization,https://old.reddit.com/r/aviation/comments/18znz5p/as_1282_kpdx_to_kont_diverted_for_rapid/
+38888500,story,2,146,Alaska Airlines Boeing 737-Max suffers window blowout after taking off,https://www.dailymail.co.uk/news/article-12932631/Brand-new-Alaska-Airlines-Boeing-737-Max-suffers-mid-air-window-BLOW-causing-depressurization-ripped-childs-shirt-jet-returned-Portland-Airport-High-tech-jet-suffered-two-deadly-crashes.html
+38888527,story,210,189,"Do we think of Git commits as diffs, snapshots, and/or histories?",https://jvns.ca/blog/2024/01/05/do-we-think-of-git-commits-as-diffs--snapshots--or-histories/
+38889156,story,152,167,Systemd through the eyes of a musl distribution maintainer,https://catfox.life/2024/01/05/systemd-through-the-eyes-of-a-musl-distribution-maintainer/
+38889539,story,90,240,Microsoft Phi-2 model changes licence to MIT,https://huggingface.co/microsoft/phi-2/commit/7e10f3ea09c0ebd373aebc73bc6e6ca58204628d
+38889774,story,347,358,Alaska Airlines grounds Boeing 737 Max 9 planes after mid-air window blowout,https://www.theguardian.com/us-news/2024/jan/06/alaska-airlines-grounds-boeing-737-max-9-planes-after-mid-air-window-blowout
+38889820,story,82,393,Csvlens: Command line CSV file viewer. Like less but made for CSV,https://github.com/YS-L/csvlens
+38889833,story,77,358,Chromium bug bounty money tree browser,https://lyra.horse/misc/chromium_vrp_tree.html
+38890489,story,41,141,The Usefulness of Useless Knowledge (1939) [pdf],https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf
+38890540,story,10,186,"A tiny hand crafted CPU emulator, C compiler, and Operating System",https://github.com/rswier/swieros
+38890564,story,129,162,Comics I Loved in 2023,https://riteshbabu.net/2024/01/05/comics-i-loved-in-2023/
+38890692,story,85,204,The best way to get unstuck,https://ggnotes.com/the-best-way-to-get-unstuck
+38890705,story,9,109,"Show HN: Building a 'liturgical lightbulb', bringing the Calendar to life",https://github.com/grahame/pharus
+38891177,story,39,202,In-browser code playgrounds,https://antonz.org/in-browser-code-playgrounds/
+38891712,story,84,155,Live Map of Swiss Trains,https://maps.vasile.ch/transit-sbb/
+38891721,story,77,101,Adélie Linux,https://www.adelielinux.org/about/
+38892044,story,323,703,IRS to begin trial of its own free tax-filing system,https://www.nytimes.com/2024/01/05/your-money/irs-tax-filing-free-online.html
+38892164,story,50,130,Tex-Oberon: Make Project Oberon Pretty Again,https://github.com/guidoism/tex-oberon
+38892685,story,53,171,Sounds of Cologne – The WDR Studio for Electronic Music,https://artsandculture.google.com/story/sounds-of-cologne-wdr/gQWRzsVclcCYPA?hl=en
+38893456,story,103,120,Chess-GPT's Internal World Model,https://adamkarvonen.github.io/machine_learning/2024/01/03/chess-world-models.html
+38893534,story,225,166,"BYD's YangWang U8 launched, can float on water for 30 minutes and sail 3km/h",https://carnewschina.com/2023/09/20/byds-yangwang-u8-launched-can-float-on-water-for-30-minutes-and-sail-3km-h/
+38893614,story,46,126,NIST identifies types of cyberattacks that manipulate behavior of AI systems,https://www.nist.gov/news-events/news/2024/01/nist-identifies-types-cyberattacks-manipulate-behavior-ai-systems
+38893684,story,52,155,Westworld: The first film with CGI (and its source code),https://behind-the-screens.tv/#ww1
+38893811,story,4,175,FAA grounds 171 Boeing planes after mid-air blowout,https://www.bbc.com/news/world-us-canada-67903655
+38893909,story,838,861,FAA orders grounding of more than 170 Boeing 737 Max 9s,https://www.cnbc.com/2024/01/06/boeing-737-max-9-grounding-after-alaska-airlines-door-blows-midflight.html
+38894208,story,31,124,Adventures of Linux Userspace at Meta [video],https://media.ccc.de/v/all-systems-go-2023-193-adventures-of-linux-userspace-at-meta
+38894397,story,69,181,Ultima (2012),https://www.filfre.net/2012/02/ultima-part-1/
+38894445,story,151,192,The Everything NPM Package,https://socket.dev/blog/when-everything-becomes-too-much
+38894631,story,49,101,NuScale Lays off 40% of its Staff,https://www.huffpost.com/entry/nuscale-layoffs-nuclear-power_n_65985ac5e4b075f4cfd24dba
+38894933,story,191,97,A tale of two teenagers (2023),https://www.aporiamagazine.com/p/a-tale-of-two-teenagers
+38895342,story,226,176,Studies suggest that relying on will power to break habits is hopeless (2019),https://www.newyorker.com/magazine/2019/10/28/can-brain-science-help-us-break-bad-habits
+38895373,story,116,141,First tunnel to a magma chamber could supercharge geothermal power,https://www.newscientist.com/article/mg26134722-100-worlds-first-tunnel-to-a-magma-chamber-could-unleash-unlimited-energy/
+38895623,story,2,121,Chess-GPT's Internal World Model,https://github.com/adamkarvonen/chess_llm_interpretability
+38896027,story,19,128,Ten Noteworthy AI Research Papers of 2023,https://magazine.sebastianraschka.com/p/10-ai-research-papers-2023
+38896096,story,61,171,"Libwebsockets: pure C library for http, websockets, MQTT",https://github.com/warmcat/libwebsockets
+38896879,story,32,170,Retro on Viberary,https://vickiboykis.com/2024/01/05/retro-on-viberary/
+38896896,story,107,411,Original Age of Empires 2 dev talks about its usage of assembly code,https://old.reddit.com/r/aoe2/comments/18ysttu/aoe_is_written_in_assembly_is_this_actually_true_o/
+38897363,story,99,221,Carta CEO's response to the unsolicited outreach to their customers' investors,https://twitter.com/henrysward/status/1743794996732735679
+38898104,story,28,248,Teachable Machine (2017),https://teachablemachine.withgoogle.com/
+38898388,story,158,115,"Nvidia Unveils RTX 5880 Graphics Card with 14,080 CUDA Cores and 48GB VRAM",https://www.nvidia.com/en-us/design-visualization/rtx-5880/
+38898934,story,149,630,Pocketbase: Open-source back end in one file,https://pocketbase.io/
+38899001,story,36,152,Linear CEO alleges Carta mishandled sensitive cap table data,https://twitter.com/karrisaarinen/status/1743824345334714587
+38899183,story,187,269,What has a 1 in a million chance? (2010),https://www.stat.berkeley.edu/~aldous/Real-World/million.html
+38899290,story,66,490,DNS Toys (2022),https://www.dns.toys/
+38899922,story,33,158,Simple Lasts Longer,https://newsletter.pnote.eu/p/simple-lasts-longer
+38899987,story,29,137,Card Game Rules,https://www.pagat.com/
+38900049,story,266,202,Someone bought 26.9 BTC on Binance and sent it to Satoshi's dead wallet,https://www.blockchain.com/explorer/transactions/btc/d7db4f96a4059c8906b953677ce533493d7b9da0f854a21b99f5772910dd0a31
+38900069,story,58,129,Lessons from building nine startups in 2023,https://marclou.beehiiv.com/p/7-lessons-from-building-9-startups-as-a-solopreneur
+38900197,story,294,205,The New York Times Launches a Strong Case Against Microsoft and OpenAI,https://katedowninglaw.com/2024/01/06/the-new-york-times-launches-a-very-strong-case-against-microsoft-and-openai/
+38900304,story,110,123,AI or Ain't: Eliza,https://zserge.com/posts/ai-eliza/
+38900577,story,249,155,Things engineers believe about Web development,https://birtles.blog/2024/01/06/weird-things-engineers-believe-about-development/
+38900843,story,68,210,802.11ah Wi-Fi HaLOW: The 1 Kilometer WiFi Standard,https://hackaday.com/2024/01/07/802-11ah-wi-fi-halow-the-1-kilometer-wifi-standard/
+38901012,story,101,237,First new VAX in 30 years? (2021),https://mail-index.netbsd.org/port-vax/2021/07/03/msg003899.html
+38901089,story,31,138,C Compiler Assembler and Runtime for C64,https://github.com/drmortalwombat/oscar64
+38901504,story,258,810,"Show HN: I made an app that consolidated 18 apps (doc, sheet, form, site, chat…)",https://nino.app
+38902042,story,51,145,"Show HN: Quickwit – OSS Alternative to Elasticsearch, Splunk, Datadog",https://github.com/quickwit-oss/quickwit
+38902258,story,44,147,Behind the scenes: the struggle for each paper (2021),https://jeffhuang.com/struggle_for_each_paper/
+38902407,story,259,235,Irish State announce plan to build a porn preference register for most of the EU,https://www.thegist.ie/the-gist-wtf-commission/
+38902414,story,70,132,The browser's biggest TLS mistake,https://blog.benjojo.co.uk/post/browsers-biggest-tls-mistake
+38902596,story,72,148,"Advice to young people, the lies I tell myself",https://jxnl.github.io/blog/writing/2024/06/01/advice-to-young-people/
+38902983,story,113,240,NHS to investigate Palantir influencer campaign as possible contract breach,https://goodlawproject.org/nhs-to-investigate-palantir-influencer-campaign-as-possible-contract-breach/
+38903074,story,113,179,Disney backs down from 'Steamboat Willie' YouTube copyright claim,https://mashable.com/article/disney-pulls-youtube-steamboat-willie-copyright-claim
+38903145,story,140,230,The immediate victims of a con would rather act as if the con never happened,https://statmodeling.stat.columbia.edu/2024/01/07/french-bio-lab-research-scandal/
+38903216,story,52,107,Defending against hypothetical moon life during Apollo 11,https://eukaryotewritesblog.com/2024/01/06/defending-against-hypothetical-moon-life-during-apollo-11/
+38903314,story,361,233,Windows XP 2024 Edition is everything I want from a new OS,https://overclock3d.net/news/software/windows-xp-2024-edition-is-everything-i-want-from-a-new-os/
+38903869,story,129,151,Just because you can doesn't mean you should: the <meter> element,https://localghost.dev/blog/just-because-you-can-doesn-t-mean-you-should-the-meter-element/
+38904418,story,133,144,"Higher fees, more ads: streaming cashes in by using the old tactics of cable TV",https://theconversation.com/with-higher-fees-and-more-ads-streaming-services-like-netflix-disney-and-hulu-are-cashing-in-by-using-the-old-tactics-of-cable-tv-215048
+38904721,story,124,164,A concrete example of what goes wrong with Apple's docs,https://www.amimetic.co.uk/blog/a-concrete-example-of-why-apples-docs-are-terrible/
+38905019,story,105,405,GitUI,https://github.com/extrawurst/gitui
+38905178,story,45,154,Mouse filmed tidying man's shed every night,https://www.theguardian.com/world/2024/jan/07/mouse-secretly-filmed-tidying-mans-shed-every-night
+38905182,story,22,126,Shecc: A self-hosting and educational C optimizing compiler,https://github.com/sysprog21/shecc
+38905280,story,69,132,When random numbers are too random: Low discrepancy sequences (2017),https://blog.demofox.org/2017/05/29/when-random-numbers-are-too-random-low-discrepancy-sequences/
+38905590,story,45,165,Show HN: I made an interactive math crossword puzzle with infinite levels,https://scientific.place/math-crossword/
+38905889,story,193,143,The optimal amount of fraud is non-zero (2022),https://www.bitsaboutmoney.com/archive/optimal-amount-of-fraud/
+38905898,story,206,434,What does the cerebellum do?,https://sarahconstantin.substack.com/p/what-does-the-cerebellum-do-anyway
+38906208,story,26,123,MK1 Flywheel Unlocks the Full Potential of AMD Instinct for LLM Inference,https://mkone.ai/blog/mk1-flywheel-amd
+38906331,story,191,453,"""LibreOffice is better at reading old Word files than Word""",https://eldritch.cafe/@sfwrtr/111716610017454919
+38906881,story,47,183,How An ASML Lithography Machine Moves a Wafer [video],https://www.youtube.com/watch?v=1fOA85xtYxs
+38906966,story,188,292,I made an app that runs Mistral 7B 0.2 LLM locally on iPhone Pros,https://apps.apple.com/us/app/offline-chat-private-ai/id6474077941
+38906989,story,118,482,Show HN: I made a HTMX Playground 100% in the browser,https://lassebomh.github.io/htmx-playground/
+38907568,story,115,328,MotorOS: a Rust-first operating system for x64 VMs,https://github.com/moturus/motor-os
+38907620,story,448,546,"iPhone that fell from hole in Alaska 737 MAX flight is found, still open to Mail",https://twitter.com/SeanSafyre/status/1744138937239822685
+38907729,story,140,148,Database of artists used to train Midjourney AI garners criticism,https://www.artnews.com/art-news/news/midjourney-ai-artists-database-1234691955/
+38907821,story,27,351,Visualizing Ext4,https://buredoranna.github.io/linux/ext4/2020/01/09/ext4-viz.html
+38908427,story,168,165,How meta built the infrastructure for Threads,https://engineering.fb.com/2023/12/19/core-infra/how-meta-built-the-infrastructure-for-threads/
+38908496,story,92,143,Why use strace in 2023? [video],https://media.ccc.de/v/all-systems-go-2023-228-why-would-you-still-want-to-use-strace-in-2023-
+38909735,story,272,294,"The phrase ""no evidence"" is a red flag for bad science communication (2021)",https://www.astralcodexten.com/p/the-phrase-no-evidence-is-a-red-flag
+38910731,story,158,207,Big Tech has already made enough money in 2024 to pay all its 2023 fines,https://proton.me/blog/big-tech-2023-fines-vs-revenue
+38911088,story,79,219,LinguaCafe: Self-hosted software for language learners to read foreign languages,https://simjanos-dev.github.io/LinguaCafeHome/
+38911407,story,147,168,Money pours into new fabs and facilities,https://semiengineering.com/money-pours-into-new-fabs-and-facilities/
+38911740,story,78,256,Why Aren't We Sieve-Ing?,https://brooker.co.za/blog/2023/12/15/sieve.html
+38911791,story,274,387,What PWA Can Do Today,https://whatpwacando.today
+38912032,story,421,316,Apple Vision Pro available in the U.S. on February 2,https://www.apple.com/newsroom/2024/01/apple-vision-pro-available-in-the-us-on-february-2/
+38912125,story,567,250,IT employment grew by just 700 jobs in 2023,https://www.wsj.com/articles/it-employment-grew-by-just-700-jobs-in-2023-down-from-267-000-in-2022-adbd8a61
+38912240,story,42,146,Researchers create first functional semiconductor made from graphene,https://techxplore.com/news/2024-01-functional-semiconductor-graphene.html
+38912497,story,270,374,Jeff Lawson steps down as CEO of Twilio,https://www.cnbc.com/2024/01/08/twilio-ceo-lawson-steps-down-after-bruising-activist-battles.html
+38912974,story,612,335,95% of container ships are now going around the Southern Tip of Africa,https://twitter.com/typesfast/status/1743654060673093754
+38913212,story,366,239,Alaska 737 cockpit voice recorder data erasure renews safety debate,https://www.reuters.com/business/aerospace-defense/alaska-737-cockpit-voice-recorder-data-erasure-renews-industry-safety-debate-2024-01-08/
+38913425,story,61,464,"Dive: A tool for exploring a Docker image, layer contents and more",https://github.com/wagoodman/dive
+38913649,story,205,146,Tuna species popular in sashimi and poke bowls in sharp decline,https://phys.org/news/2024-01-tuna-species-popular-sashimi-bowls.html
+38914407,story,57,408,Elixir is now a gradually typed language,https://twitter.com/josevalim/status/1744395345872683471
+38914764,story,50,278,An overview of distributed Postgres architectures,https://www.crunchydata.com/blog/an-overview-of-distributed-postgresql-architectures
+38915759,story,137,322,OpenBSD KDE Plasma Desktop,https://rsadowski.de/posts/2024-01-09-openbsd-kde/
+38915775,story,61,274,Mario Maker 2 API,https://tgrcode.com/posts/mario_maker_2_api
+38915999,story,132,183,Show HN: Auto Wiki – Turn your codebase into a Wiki,https://wiki.mutable.ai
+38916212,story,83,146,Solver Performance: 1989 vs. 2024,https://www.solvermax.com/blog/solver-performance-1989-vs-2024
+38916647,story,19,145,Trade-offs between Different CRDTs,https://interjectedfuture.com/trade-offs-between-different-crdts/
+38916663,story,166,340,Golden Rules of Interface Design (2013),https://www.cs.umd.edu/~ben/goldenrules.html
+38917175,story,139,329,The curious case of the Raspberry Pi in the network closet (2019),https://blog.haschek.at/2019/the-curious-case-of-the-RasPi-in-our-network.html
+38917307,story,13,197,How does one patch KDE2 under FreeBSD? (2012),https://knowyourmeme.com/memes/how-does-one-patch-kde2-under-freebsd
+38917749,story,164,246,Cells across the body talk to each other about aging,https://www.quantamagazine.org/cells-across-the-body-talk-to-each-other-about-aging-20240108/
+38917820,story,735,506,United finds loose bolts on plug doors during 737 Max 9 inspections,https://theaircurrent.com/feed/dispatches/united-finds-loose-bolts-on-plug-doors-during-737-max-9-inspections/
+38918279,story,311,245,Duolingo Cuts 10% of Contractors as It Uses More AI to Create App Content,https://www.bloomberg.com/news/articles/2024-01-08/duolingo-cuts-10-of-contractors-in-move-to-greater-use-of-ai
+38918310,story,5,146,United Airlines inspections find loose bolts on several 737 Max 9 aircraft,https://www.cnbc.com/2024/01/08/united-airlines-737-max-9-inspections-turn-up-loose-bolts.html
+38918418,story,131,326,Ask HN: Good book to learn modern networking?,\N
+38919884,story,77,190,Turing Complete Transformers: Two Transformers Are More Powerful Than One,https://openreview.net/forum?id=MGWsPGogLH
+38920043,story,386,981,Polars,https://pola.rs/
+38920738,story,340,220,Macs can now inform Apple if any liquids have been detected in the USB-C ports,https://9to5mac.com/2023/11/03/macs-liquids-detected-in-usb-c-ports/
+38921237,story,99,215,I cut GTA Online loading times by 70% (2021),https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/
+38921343,story,114,225,Carta to exit secondary trading business,https://henrysward.medium.com/should-carta-facilitate-secondary-trading-c319e0c9f080
+38921441,story,147,603,Why does holding a key fob to your head increase its range?,https://physics.stackexchange.com/questions/101913/why-does-a-remote-car-key-work-when-held-to-your-head-body
+38921518,story,29,164,Mode7 Graphics Library for Playdate,https://github.com/risolvipro/playdate-mode7
+38921668,story,150,359,Mixtral 8x7B: A sparse Mixture of Experts language model,https://arxiv.org/abs/2401.04088
+38922040,story,40,149,Bit-Banging Bluetooth Low Energy,https://dmitry.gr/?r=05.Projects&proj=11.%20Bluetooth%20LE%20fakery
+38922657,story,203,304,DARPA Moves Forward on X-65: Plane with no moving control surfaces,https://www.darpa.mil/news-events/2024-01-03
+38923015,story,28,189,Research paper is also an executable x86 program [pdf],http://tom7.org/abc/paper.pdf
+38923627,story,394,547,Where Have All the Websites Gone?,https://www.fromjason.xyz/p/notebook/where-have-all-the-websites-gone/
+38923741,story,521,1081,Python 3.13 Gets a JIT,https://tonybaloney.github.io/posts/python-gets-a-jit.html
+38923969,story,307,263,"Heat pumps, more than you wanted to know (2023)",https://calv.info/heat-pumps
+38924159,story,100,187,Using Git Offline,https://www.gibbard.me/using_git_offline/
+38924300,story,309,447,www.google.com – The page is blank when accessed,https://github.com/webcompat/web-bugs/issues/131916
+38925307,story,105,398,Turing Complete is a game about computer science,https://turingcomplete.game/
+38925802,story,55,146,"AI Toolkit: Give a brain to your game's NPCs, a header-only C++ library",https://github.com/linkdd/aitoolkit
+38925928,story,43,171,Nebula is an open-source and free-to-use modern C++ game engine,https://github.com/gscept/nebula
+38926476,story,324,270,"Apple tells EU it has five different App Stores, not just one",https://9to5mac.com/2024/01/09/five-different-app-stores/
+38926978,story,146,169,"GE Vernova announces order of 674 wind turbines, providing 2.4 GW of power",https://www.ge.com/news/press-releases/ge-vernova-announces-2point4-gw-order-for-pattern-energy-sunzia-wind-project
+38927960,story,142,199,Missing the Point of WebAssembly,http://wingolog.org/archives/2024/01/08/missing-the-point-of-webassembly
+38928182,story,148,178,Samsung forecasts 85% drop in profit as chip sales falter,https://koreajoongangdaily.joins.com/news/2024-01-09/business/industry/Samsung-forecasts-85-drop-in-profit-for-last-year-amid-chip-slump/1954130
+38928277,story,141,320,Building an e-ink picture frame that displays an iCloud photo album,https://ben.page/eink
+38928951,story,553,548,Is my plane a 737 MAX?,https://www.ismyplanea737max.com/
+38928970,story,126,172,The Ugliest Airplane: An Appreciation of the Transavia AirTruk,https://www.smithsonianmag.com/air-space-magazine/ugliest-airplane-appreciation-180978708/
+38929369,story,48,165,"Hobbes OS/2 Archive: As of April 15th, 2024 this site will no longer exist",https://hobbes.nmsu.edu/
+38929474,story,352,363,Databases and why their complexity is now unnecessary,https://blog.redplanetlabs.com/2024/01/09/everything-wrong-with-databases-and-why-their-complexity-is-now-unnecessary/
+38929917,story,18,172,DeepFlow – open-source eBPF Distributed Tracing,https://deepflow.io/
+38930011,story,127,146,Ex Post Office CEO hands back award after IT failures lead to false convictions,https://www.bbc.com/news/uk-67925304
+38930126,story,512,352,Rabbit: LLM-First Mobile Phone,https://www.rabbit.tech/
+38930928,story,44,273,"Aim, fire, scan: the 80/20 of executing on big projects",https://www.indiehackers.com/post/aim-fire-scan-the-80-20-of-executing-on-big-projects-571580cd0a
+38931559,story,220,483,Contra Wirecutter on the IKEA air purifier (2022),https://dynomight.net/ikea-purifier/
+38932398,story,44,262,Linux 6.8 Network Optimizations Can Boost TCP Performance by ~40%,https://www.phoronix.com/news/Linux-6.8-Networking
+38932489,story,2,186,"Rabbit R1, Designed by Teenage Engineering",https://www.rabbit.tech/
+38932509,story,1,330,"SEC's X Account Hacked, Bitcoin Spot ETFs Not yet Approved",https://en.bitcoinsistemi.com/breaking-gary-gensler-says-secs-x-account-hacked-bitcoin-spot-etfs-not-yet-approved/
+38932603,story,209,494,Wikihouse: Open-Source Houses,https://www.wikihouse.cc/
+38933021,story,259,277,"Ibogaine banishes PTSD, small study finds",https://www.nature.com/articles/d41586-024-00012-z
+38933315,story,464,448,"Twitch to Cut 500 Employees, About 35% of Staff",https://www.bloomberg.com/news/articles/2024-01-09/amazon-s-twitch-to-cut-500-employees-about-35-of-staff
+38933973,story,123,147,Juniper Networks to Combine with HPE,https://blogs.juniper.net/en-us/driven-by-experience/juniper-networks-to-combine-with-hpe-accelerating-ai-native-networking-leadership
+38933999,story,474,1081,I pwned half of America's fast food chains simultaneously,https://mrbruh.com/chattr/
+38934013,story,179,425,"OpenWRT turns 20; wants to launch their ""first upstream supported"" design",https://lwn.net/ml/openwrt-devel/a8aaa495-da0b-4ddc-8c4f-3e1192d8b012@phrozen.org/
+38934180,story,8,8,Ask HN: Anybody finding AI agents useful?,\N
+38934183,story,2,27,"""Yes, We Have No Bolts"" 9 Jan 737 MAX-9 Update [video]",https://www.youtube.com/watch?v=ubCQZtLTAug
+38934226,story,144,201,Mathematica 14,https://writings.stephenwolfram.com/2024/01/the-story-continues-announcing-version-14-of-wolfram-language-and-mathematica/
+38934249,story,3,60,The Spread of European Printing Activity (1450-1650),https://arts.st-andrews.ac.uk/visualisinghistory/posts/the-spread-of-european-printing-activity-1450-1650-mapped
+38934270,story,7,85,SSH-Snake: Automatic traversal of networks using SSH private keys,https://joshua.hu/ssh-snake-ssh-network-traversal-discover-ssh-private-keys-network-graph
+38934444,story,0,9,Humane lays off 4 percent of employees before releasing its AI Pin,https://www.theverge.com/2024/1/9/24032274/humane-layoffs-ai-pin
+38934458,story,4,17,The Downfall of a Great American Airplane Company – An Insider's Perspective,https://www.airliners.net/forum/viewtopic.php?t=213075
+38934513,story,4,33,How Johnny can persuade LLMs to jailbreak them,https://chats-lab.github.io/persuasive_jailbreaker/
+38934607,story,45,122,Show HN: Peer-to-peer mini r/place with Proof of Work,https://tropical.pages.dev/pow/
+38934666,story,60,162,24 Hours of Lemons,https://24hoursoflemons.com/
+38934802,story,0,16,Musk Sold MAGA on HCQ – and Opened the Covid-19 Disinformation Floodgates,https://whowhatwhy.org/culture/journalism-media/how-musk-sold-maga-on-hcq-and-opened-the-covid-19-disinformation-floodgates/
+38934824,story,8,166,Glucoboy,https://shonumi.github.io/articles/art33.html
+38934862,story,1,8,BBEdit 15 adds ChatGPT support,https://sixcolors.com/post/2024/01/bbedit-15-adds-chatgpt-support/
+38934866,story,1,14,10 years since I warned you's about Bitcoin,https://livelaugh.blog/posts/10-years-since-i-warned-you-about-bitcoin/
+38935032,story,2,22,Jeff Geerling reviews MNT Reform open-source laptop [video],https://www.youtube.com/watch?v=_DA0Jr4WH-4
+38935048,story,268,379,Gmail and Yahoo’s 2024 inbox protections and what they mean for email programs,https://www.mailgun.com/blog/deliverability/gmail-and-yahoo-inbox-updates-2024/
+38935205,story,176,637,I quit my job to work full time on my open source project,https://ellie.wtf/posts/i-quit-my-job-to-work-full-time-on-my-open-source-project
+38935265,story,0,7,AI Content on Steam,https://store.steampowered.com/news/group/4145017/view/3862463747997849618
+38935286,story,55,70,Let's make the indie web easier,https://gilest.org/indie-easy.html
+38935372,story,2,7,Waymo Is Winning the Self-Driving Race,https://www.bloomberg.com/opinion/articles/2024-01-09/slow-and-steady-waymo-is-winning-the-self-driving-race-for-alphabet
+38935468,story,65,73,If Carpenters Were Hired Like Programmers,https://jasonbock.substack.com/p/if-carpenters-were-hired-like-programmers
+38935481,story,1,10,Redeployment Part One,https://brr.fyi/posts/redeployment-part-one
+38935485,story,62,152,Mariposa – A programming language with time-travel,https://github.com/ambulancja/mariposa
+38935526,story,103,88,Investigating Rock Radio with Rick Beato,https://starsafterstarsafterstars.substack.com/p/investigating-rock-radio-with-rick
+38935605,story,875,498,The teen mental illness epidemic is international (2023),https://www.afterbabel.com/p/international-mental-illness-part-one
+38935610,story,1,14,Attack of the Naked Short Sellers,https://www.forbes.com/sites/brandonkochkodin/2023/12/27/attack-of-the-naked-short-sellers-mythical-beasts-of-the-night-or-how-meme-stock-investors-went-cult-y/
+38935657,story,12,12,Not even Notepad is safe from Microsoft's big AI push in Windows,https://www.theverge.com/2024/1/9/24032117/microsoft-windows-notepad-generative-ai-option
+38935714,story,89,109,Ask HN: Those making $500+/month on side projects in 2024 – Show and tell,\N
+38935786,story,1,12,MagicVideo-V2: Multi-Stage High-Aesthetic Video Generation,https://magicvideov2.github.io/
+38935838,story,32,19,Why Instagram failed to become TikTok,https://diklein.com/why-instagram-failed-to-become-tiktok
+38935877,story,3,21,Hyundai's four-passenger eVTOL will be ready for 2028,https://www.theverge.com/2024/1/9/24028009/hyundai-air-mobility-supernal-evtol-ces
+38936074,story,12,12,Ask HN: How to deal with morale after layoffs?,\N
+38936102,story,10,108,Atuin replaces your existing shell history with a SQLite database,https://github.com/atuinsh/atuin
+38936178,story,0,9,All India Pregnant Job service: How these Indian men fell for a scam,https://www.bbc.com/news/world-asia-india-67860456
+38936199,story,5,35,BlackRock announces cuts of roughly 600 jobs,https://www.reuters.com/business/finance/blackrock-announces-cuts-roughly-600-jobs-2024-01-09/
+38936268,story,8,15,U.S. Money Supply Hasn't Done This Since the Great Depression,https://www.fool.com/investing/2024/01/07/money-supply-great-depression-big-move-in-stocks/
+38936312,story,9,16,Book recommendations about the history of programming,\N
+38936341,story,72,175,Linkhut: A Social Bookmarking Site,https://ln.ht/
+38936530,story,0,9,Why woodpeckers don't get concussions,https://pubs.aip.org/physicstoday/article/77/1/54/2930559/Why-woodpeckers-don-t-get-concussionsContrary-to
+38936569,story,1,11,Star Trek: The Deep Space Nine episode that predicted a US crisis,https://www.bbc.com/culture/article/20240109-star-trek-the-deep-space-nine-episode-that-predicted-a-us-crisis

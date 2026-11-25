@@ -13,6 +13,8 @@ dependencies = [
     "requests>=2.34.2",
     "psycopg[binary]>=3.3.4",
     "loguru>=0.7.3",
+    "streamlit>=1.67.0",
+    "altair>=6.3.0",
 ]
 
 [project.scripts]

@@ -1,0 +1,541 @@
+item_id,item_type,text,points,poll_id
+38998201,poll_option,Dreamer,4,38998200
+38998202,poll_option,Realist,4,38998200
+39071317,poll_option,Yes,1,39071316
+39071318,poll_option,No,1,39071316
+39071319,poll_option,"Yes, but only if you’re actually a Credentialed Scientist",1,39071316
+39071320,poll_option,"No, addiction is simply a matter of willpower",1,39071316
+39071321,poll_option,"No, addiction is a moral failing. Addicts can’t be helped. The only solution is to lock them all up",1,39071316
+39071322,poll_option,"Yes, anything’s better than jail&#x2F;prison for helping people with their compulsive behavior",2,39071316
+39071323,poll_option,"Yes, and I pledge to help spread the good news of effective interventions for addiction",1,39071316
+39155012,poll_option,"Sitting, in a chair",7,39155011
+39155013,poll_option,"Reclining, on a sofa",2,39155011
+39155014,poll_option,"Standing, at a (standing-) desk",1,39155011
+39155015,poll_option,Other?,1,39155011
+39299047,poll_option,Asia,1,39299046
+39299048,poll_option,Australia and Oceania,2,39299046
+39299049,poll_option,Central America and the Caribbean,1,39299046
+39299050,poll_option,Europe,8,39299046
+39299051,poll_option,"Middle East, North Africa, and Greater Arabia",1,39299046
+39299052,poll_option,North America,7,39299046
+39299053,poll_option,South America,2,39299046
+39299054,poll_option,Sub-Saharan Africa,2,39299046
+39299055,poll_option,Other,1,39299046
+39299056,poll_option,Prefer not to say,1,39299046
+39317534,poll_option,None &#x2F; not applicable,5,39317533
+39317535,poll_option,O(1),1,39317533
+39317536,poll_option,O(10),2,39317533
+39317537,poll_option,O(100),4,39317533
+39317538,poll_option,O(1000),1,39317533
+39317539,poll_option,"O(10,000)",1,39317533
+39317540,poll_option,"O(100,000) or more",1,39317533
+39452075,poll_option,USA,3,39452074
+39452076,poll_option,Europe,7,39452074
+39452077,poll_option,Asia,2,39452074
+39452078,poll_option,North America (except USA),1,39452074
+39452079,poll_option,Oceania,2,39452074
+39452080,poll_option,South America,2,39452074
+39452081,poll_option,Africa,1,39452074
+39474748,poll_option,10 months,1,39474747
+39474749,poll_option,18 months,1,39474747
+39474750,poll_option,24 months,2,39474747
+39474751,poll_option,36 months,1,39474747
+39474752,poll_option,never,3,39474747
+39510683,poll_option,Yes,6,39510682
+39510684,poll_option,No,2,39510682
+39552753,poll_option,Work,2,39552752
+39552754,poll_option,Play,1,39552752
+39572683,poll_option,Yes,17,39572682
+39572684,poll_option,No,45,39572682
+39576253,poll_option,Very much,46,39576252
+39576254,poll_option,Somewhat,5,39576252
+39576255,poll_option,Neutral,2,39576252
+39576256,poll_option,Not really,1,39576252
+39576257,poll_option,Don&#x27;t care at all,2,39576252
+39596613,poll_option,Windows,3,39596612
+39596614,poll_option,macOS,5,39596612
+39596615,poll_option,Linux,9,39596612
+39596616,poll_option,iPadOS,1,39596612
+39596617,poll_option,Android on desktop (but why?),1,39596612
+39596618,poll_option,Chrome OS,1,39596612
+39596619,poll_option,*BSD,2,39596612
+39596620,poll_option,Other (please leave a comment below),2,39596612
+39596842,poll_option,iOS in desktop mode somehow,1,39596612
+39715532,poll_option,Afghanistan,1,39715531
+39715533,poll_option,Albania,1,39715531
+39715534,poll_option,Algeria,1,39715531
+39715535,poll_option,Andorra,1,39715531
+39715536,poll_option,Angola,1,39715531
+39715537,poll_option,Antigua and Barbuda,1,39715531
+39715538,poll_option,Argentina,2,39715531
+39715539,poll_option,Armenia,1,39715531
+39715540,poll_option,Australia,1,39715531
+39715541,poll_option,Austria,1,39715531
+39715542,poll_option,Azerbaijan,1,39715531
+39715543,poll_option,Bahrain,1,39715531
+39715544,poll_option,Bangladesh,1,39715531
+39715545,poll_option,Barbados,1,39715531
+39715546,poll_option,Belarus,1,39715531
+39715547,poll_option,Belgium,1,39715531
+39715548,poll_option,Belize,1,39715531
+39715549,poll_option,Benin,1,39715531
+39715550,poll_option,Bhutan,1,39715531
+39715551,poll_option,Bolivia,1,39715531
+39715552,poll_option,Bosnia and Herzegovina,1,39715531
+39715553,poll_option,Botswana,1,39715531
+39715554,poll_option,Brazil,1,39715531
+39715555,poll_option,Brunei,1,39715531
+39715556,poll_option,Bulgaria,1,39715531
+39715557,poll_option,Burkina Faso,1,39715531
+39715558,poll_option,Burundi,1,39715531
+39715559,poll_option,Cabo Verde,1,39715531
+39715560,poll_option,Cambodia,1,39715531
+39715561,poll_option,Cameroon,1,39715531
+39715562,poll_option,Canada,1,39715531
+39715563,poll_option,Central African Republic,1,39715531
+39715564,poll_option,Chad,1,39715531
+39715565,poll_option,Chile,1,39715531
+39715566,poll_option,China,1,39715531
+39715567,poll_option,Colombia,1,39715531
+39715568,poll_option,Comoros,1,39715531
+39715569,poll_option,Costa Rica,1,39715531
+39715570,poll_option,Croatia,1,39715531
+39715571,poll_option,Cuba,1,39715531
+39715572,poll_option,Cyprus,1,39715531
+39715573,poll_option,Czech Republic,1,39715531
+39715574,poll_option,Côte d’Ivoire,1,39715531
+39715575,poll_option,Democratic Republic of the Congo,1,39715531
+39715576,poll_option,Denmark,1,39715531
+39715577,poll_option,Djibouti,1,39715531
+39715578,poll_option,Dominica,1,39715531
+39715579,poll_option,Dominican Republic,1,39715531
+39715580,poll_option,Ecuador,1,39715531
+39715581,poll_option,Egypt,1,39715531
+39715582,poll_option,El Salvador,1,39715531
+39715583,poll_option,Equatorial Guinea,1,39715531
+39715584,poll_option,Eritrea,1,39715531
+39715585,poll_option,Estonia,1,39715531
+39715586,poll_option,Eswatini,1,39715531
+39715587,poll_option,Ethiopia,1,39715531
+39715588,poll_option,Federated States of Micronesia,1,39715531
+39715589,poll_option,Fiji,1,39715531
+39715590,poll_option,Finland,1,39715531
+39715591,poll_option,France,1,39715531
+39715592,poll_option,Gabon,1,39715531
+39715593,poll_option,Georgia,1,39715531
+39715594,poll_option,Germany,1,39715531
+39715595,poll_option,Ghana,1,39715531
+39715596,poll_option,Greece,1,39715531
+39715597,poll_option,Grenada,1,39715531
+39715598,poll_option,Guatemala,1,39715531
+39715599,poll_option,Guinea,1,39715531
+39715600,poll_option,Guinea-Bissau,1,39715531
+39715601,poll_option,Guyana,1,39715531
+39715602,poll_option,Haiti,1,39715531
+39715603,poll_option,Honduras,1,39715531
+39715604,poll_option,Hungary,1,39715531
+39715605,poll_option,Iceland,1,39715531
+39715606,poll_option,India,1,39715531
+39715607,poll_option,Indonesia,1,39715531
+39715608,poll_option,Iran,1,39715531
+39715609,poll_option,Iraq,1,39715531
+39715610,poll_option,Ireland,1,39715531
+39715611,poll_option,Israel,1,39715531
+39715612,poll_option,Italy,1,39715531
+39715613,poll_option,Jamaica,1,39715531
+39715614,poll_option,Japan,1,39715531
+39715615,poll_option,Jordan,1,39715531
+39715616,poll_option,Kazakhstan,1,39715531
+39715617,poll_option,Kenya,1,39715531
+39715618,poll_option,Kiribati,1,39715531
+39715619,poll_option,Kosovo,1,39715531
+39715620,poll_option,Kuwait,1,39715531
+39715621,poll_option,Kyrgyzstan,1,39715531
+39715622,poll_option,Laos,1,39715531
+39715623,poll_option,Latvia,1,39715531
+39715624,poll_option,Lebanon,1,39715531
+39715625,poll_option,Lesotho,1,39715531
+39715626,poll_option,Liberia,1,39715531
+39715627,poll_option,Libya,1,39715531
+39715628,poll_option,Liechtenstein,1,39715531
+39715629,poll_option,Lithuania,1,39715531
+39715630,poll_option,Luxembourg,1,39715531
+39715631,poll_option,Madagascar,1,39715531
+39715632,poll_option,Malawi,1,39715531
+39715633,poll_option,Malaysia,1,39715531
+39715634,poll_option,Maldives,1,39715531
+39715635,poll_option,Mali,1,39715531
+39715636,poll_option,Malta,1,39715531
+39715637,poll_option,Marshall Islands,1,39715531
+39715638,poll_option,Mauritania,1,39715531
+39715639,poll_option,Mauritius,1,39715531
+39715640,poll_option,Mexico,1,39715531
+39715641,poll_option,Moldova,1,39715531
+39715642,poll_option,Monaco,1,39715531
+39715643,poll_option,Mongolia,1,39715531
+39715644,poll_option,Montenegro,1,39715531
+39715645,poll_option,Morocco,1,39715531
+39715646,poll_option,Mozambique,1,39715531
+39715647,poll_option,Myanmar,1,39715531
+39715648,poll_option,Namibia,1,39715531
+39715649,poll_option,Nauru,1,39715531
+39715650,poll_option,Nepal,1,39715531
+39715651,poll_option,Netherlands,1,39715531
+39715652,poll_option,New Zealand,1,39715531
+39715653,poll_option,Nicaragua,1,39715531
+39715654,poll_option,Niger,1,39715531
+39715655,poll_option,Nigeria,1,39715531
+39715656,poll_option,Nomad,1,39715531
+39715657,poll_option,North Korea,1,39715531
+39715658,poll_option,North Macedonia,1,39715531
+39715659,poll_option,Norway,1,39715531
+39715660,poll_option,Oman,1,39715531
+39715661,poll_option,Other,1,39715531
+39715662,poll_option,Pakistan,1,39715531
+39715663,poll_option,Palau,1,39715531
+39715664,poll_option,Panama,1,39715531
+39715665,poll_option,Papua New Guinea,1,39715531
+39715666,poll_option,Paraguay,1,39715531
+39715667,poll_option,Peru,1,39715531
+39715668,poll_option,Philippines,1,39715531
+39715669,poll_option,Poland,1,39715531
+39715670,poll_option,Portugal,1,39715531
+39715671,poll_option,Qatar,1,39715531
+39715672,poll_option,Republic of the Congo,1,39715531
+39715673,poll_option,Romania,1,39715531
+39715674,poll_option,Russia,1,39715531
+39715675,poll_option,Rwanda,1,39715531
+39715676,poll_option,Saint Kitts and Nevis,1,39715531
+39715677,poll_option,Saint Lucia,1,39715531
+39715678,poll_option,Saint Vincent and the Grenadines,1,39715531
+39715679,poll_option,Samoa,1,39715531
+39715680,poll_option,San Marino,1,39715531
+39715681,poll_option,Sao Tome and Principe,1,39715531
+39715682,poll_option,Saudi Arabia,1,39715531
+39715683,poll_option,Senegal,1,39715531
+39715684,poll_option,Serbia,1,39715531
+39715685,poll_option,Seychelles,1,39715531
+39715686,poll_option,Sierra Leone,1,39715531
+39715687,poll_option,Singapore,1,39715531
+39715688,poll_option,Slovakia,1,39715531
+39715689,poll_option,Slovenia,1,39715531
+39715690,poll_option,Solomon Islands,1,39715531
+39715691,poll_option,Somalia,1,39715531
+39715692,poll_option,South Africa,1,39715531
+39715693,poll_option,South Korea,1,39715531
+39715694,poll_option,South Sudan,1,39715531
+39715695,poll_option,Spain,1,39715531
+39715696,poll_option,Sri Lanka,1,39715531
+39715697,poll_option,Sudan,1,39715531
+39715698,poll_option,Suriname,1,39715531
+39715699,poll_option,Sweden,1,39715531
+39715700,poll_option,Switzerland,1,39715531
+39715701,poll_option,Syria,1,39715531
+39715702,poll_option,Taiwan,1,39715531
+39715703,poll_option,Tajikistan,1,39715531
+39715704,poll_option,Tanzania,1,39715531
+39715705,poll_option,Thailand,1,39715531
+39715706,poll_option,The Bahamas,1,39715531
+39715707,poll_option,The Gambia,1,39715531
+39715708,poll_option,Timor-Leste,1,39715531
+39715709,poll_option,Togo,1,39715531
+39715710,poll_option,Tonga,1,39715531
+39715711,poll_option,Trinidad and Tobago,1,39715531
+39715712,poll_option,Tunisia,1,39715531
+39715713,poll_option,Turkey,1,39715531
+39715714,poll_option,Turkmenistan,1,39715531
+39715715,poll_option,Tuvalu,1,39715531
+39715716,poll_option,US: Alabama,1,39715531
+39715717,poll_option,US: Alaska,1,39715531
+39715718,poll_option,US: American Samoa,1,39715531
+39715719,poll_option,US: Arizona,1,39715531
+39715720,poll_option,US: Arkansas,1,39715531
+39715721,poll_option,US: California,1,39715531
+39715722,poll_option,US: Colorado,1,39715531
+39715723,poll_option,US: Connecticut,1,39715531
+39715724,poll_option,US: Delaware,1,39715531
+39715725,poll_option,US: District of Columbia,1,39715531
+39715726,poll_option,US: Florida,1,39715531
+39715727,poll_option,US: Georgia,1,39715531
+39715728,poll_option,US: Guam,1,39715531
+39715729,poll_option,US: Hawaii,1,39715531
+39715730,poll_option,US: Idaho,1,39715531
+39715731,poll_option,US: Illinois,1,39715531
+39715732,poll_option,US: Indiana,1,39715531
+39715733,poll_option,US: Iowa,1,39715531
+39715734,poll_option,US: Kansas,1,39715531
+39715735,poll_option,US: Kentucky,2,39715531
+39715736,poll_option,US: Louisiana,1,39715531
+39715737,poll_option,US: Maine,1,39715531
+39715738,poll_option,US: Maryland,1,39715531
+39715739,poll_option,US: Massachusetts,2,39715531
+39715740,poll_option,US: Michigan,2,39715531
+39715741,poll_option,US: Minnesota,2,39715531
+39715742,poll_option,US: Mississippi,1,39715531
+39715743,poll_option,US: Missouri,1,39715531
+39715744,poll_option,US: Montana,1,39715531
+39715745,poll_option,US: Nebraska,1,39715531
+39715746,poll_option,US: Nevada,1,39715531
+39715747,poll_option,US: New Hampshire,1,39715531
+39715748,poll_option,US: New Jersey,1,39715531
+39715749,poll_option,US: New Mexico,1,39715531
+39715750,poll_option,US: New York,1,39715531
+39715751,poll_option,US: North Carolina,1,39715531
+39715752,poll_option,US: North Dakota,1,39715531
+39715753,poll_option,US: Northern Mariana Islands,1,39715531
+39715754,poll_option,US: Ohio,1,39715531
+39715755,poll_option,US: Oklahoma,1,39715531
+39715756,poll_option,US: Oregon,1,39715531
+39715757,poll_option,US: Pennsylvania,1,39715531
+39715758,poll_option,US: Puerto Rico,1,39715531
+39715759,poll_option,US: Rhode Island,1,39715531
+39715760,poll_option,US: South Carolina,1,39715531
+39715761,poll_option,US: South Dakota,1,39715531
+39715762,poll_option,US: Tennessee,1,39715531
+39715763,poll_option,US: Texas,1,39715531
+39715764,poll_option,US: US Virgin Islands,1,39715531
+39715765,poll_option,US: Utah,1,39715531
+39715766,poll_option,US: Vermont,1,39715531
+39715767,poll_option,US: Virginia,1,39715531
+39715768,poll_option,US: Washington,2,39715531
+39715769,poll_option,US: West Virginia,1,39715531
+39715770,poll_option,US: Wisconsin,1,39715531
+39715771,poll_option,US: Wyoming,1,39715531
+39715772,poll_option,Uganda,1,39715531
+39715773,poll_option,Ukraine,1,39715531
+39715774,poll_option,United Arab Emirates,1,39715531
+39715775,poll_option,United Kingdom,1,39715531
+39715776,poll_option,Uruguay,1,39715531
+39715777,poll_option,Uzbekistan,1,39715531
+39715778,poll_option,Vanuatu,1,39715531
+39715779,poll_option,Vatican City,1,39715531
+39715780,poll_option,Venezuela,1,39715531
+39715781,poll_option,Vietnam,1,39715531
+39715782,poll_option,Yemen,1,39715531
+39715783,poll_option,Zambia,1,39715531
+39715784,poll_option,Zimbabwe,1,39715531
+39731879,poll_option,"Yes, Dan Luu is right; he is a prophet, and you are a heretic for having *any* CSS at all!",5,39731878
+39731880,poll_option,"Dan Luu is wrong, but your websites still fatties; keep it under 1 kB.",2,39731878
+39731881,poll_option,"Dan Luu is wrong, and your websites are perfect at under 10 kB.",3,39731878
+39731882,poll_option,"Just 10 kB? What are we, brutalists? The sweet spot is under 100 kB!",1,39731878
+39731883,poll_option,"If there ain&#x27;t a whole meg, it ain&#x27;t a nest egg. You can use up to 1 MB.",3,39731878
+39731884,poll_option,I WANT ALL THE MEGS!,1,39731878
+40087143,poll_option,Google,2,40087142
+40087144,poll_option,Bing,1,40087142
+40087145,poll_option,Brave Search,1,40087142
+40087146,poll_option,DuckDuckGo,8,40087142
+40087147,poll_option,You,1,40087142
+40087148,poll_option,Perplexity,1,40087142
+40087149,poll_option,Kagi,5,40087142
+40087150,poll_option,ChatGPT,1,40087142
+40109757,poll_option,"Was created by an all-knowing, all-powerful entity",1,40109756
+40109758,poll_option,"Emerged naturally, but will inevitably create an all-knowing, all-powerful entity",1,40109756
+40109759,poll_option,"Both, it&#x27;s a cycle",1,40109756
+40109760,poll_option,"Neither, it emerged naturally (or always existed) and will not necessarily create an all-knowing, all-powerful entity",2,40109756
+40109761,poll_option,"Who cares, HN has polls?!",4,40109756
+40215935,poll_option,200 years forward,1,40215934
+40215936,poll_option,200 years back,1,40215934
+40215937,poll_option,1 million years forward,1,40215934
+40215938,poll_option,1 million years back,1,40215934
+40215939,poll_option,500 million years forward,2,40215934
+40215940,poll_option,500 million years back,1,40215934
+40244703,poll_option,Yes — Discord is great,5,40244702
+40244704,poll_option,No — Discord is not great,9,40244702
+40336657,poll_option,React,2,40336656
+40336658,poll_option,Angular,1,40336656
+40336659,poll_option,Vue,1,40336656
+40336660,poll_option,Svelte,3,40336656
+40336661,poll_option,Solid,1,40336656
+40336662,poll_option,Other,1,40336656
+40336663,poll_option,None,2,40336656
+40418683,poll_option,No,1,40418682
+40418684,poll_option,Yes for a variety of purposes,1,40418682
+40418685,poll_option,Yes but only to schedule posts,1,40418682
+40506569,poll_option,Yes,1,40506568
+40506570,poll_option,No,1,40506568
+40506571,poll_option,Birthplace,1,40506568
+40660398,poll_option,Yes,19,40660397
+40660399,poll_option,No,37,40660397
+40685753,poll_option,A realistic reflection of the value it will bring in the near future.,74,40685752
+40685754,poll_option,Overhyped and likely to lead to disappointment in the near future.,246,40685752
+40685755,poll_option,Unsure.,25,40685752
+40689516,poll_option,Anthropic (Claude Opus),1,40689515
+40689517,poll_option,Anthropic (Claude Sonnet),1,40689515
+40689518,poll_option,OpenAI (GPT 4o),3,40689515
+40689519,poll_option,OpenAI (GPT 3.5 Turbo),2,40689515
+40689520,poll_option,Google (Gemini 1.5 Flash),1,40689515
+40689521,poll_option,Other,1,40689515
+40775333,poll_option,Yes,2,40775332
+40775334,poll_option,"Perhaps not in the next 2 years, but probably in the next 3-5 years",2,40775332
+40775335,poll_option,"No, it will remain free",3,40775332
+40854153,poll_option,C#,2,40854152
+40854154,poll_option,JavaScript,2,40854152
+40854155,poll_option,C++,2,40854152
+40854156,poll_option,C,2,40854152
+40854157,poll_option,Java,1,40854152
+40854158,poll_option,Python,5,40854152
+40854159,poll_option,ADA,1,40854152
+40854160,poll_option,Ruby,1,40854152
+40854161,poll_option,Haskell,1,40854152
+40854162,poll_option,Swift,1,40854152
+40854163,poll_option,Kotlin,1,40854152
+40854164,poll_option,Flutter&#x2F;Dart,1,40854152
+40854165,poll_option,Assembly,1,40854152
+40854166,poll_option,Perl,1,40854152
+40854167,poll_option,PHP,1,40854152
+40854168,poll_option,OCAML,1,40854152
+40854169,poll_option,Zig,1,40854152
+40854170,poll_option,Rust,1,40854152
+40854171,poll_option,Lua,2,40854152
+40854172,poll_option,Go,2,40854152
+40854173,poll_option,Other Interpreted,1,40854152
+40854174,poll_option,Other Compiled,2,40854152
+40861797,poll_option,Yes,1,40861796
+40861798,poll_option,No,12,40861796
+40953211,poll_option,Not at all,1,40953210
+40953212,poll_option,Sometimes,1,40953210
+40953213,poll_option,Often,1,40953210
+40953214,poll_option,Always,1,40953210
+41010067,poll_option,incompetence,1,41010066
+41010068,poll_option,malice,2,41010066
+41045566,poll_option,react,5,41045565
+41045567,poll_option,vue,3,41045565
+41045568,poll_option,angular,1,41045565
+41045569,poll_option,jquery,1,41045565
+41045570,poll_option,vanilla js,5,41045565
+41045571,poll_option,elm,1,41045565
+41045572,poll_option,phoenix liveview,2,41045565
+41045841,poll_option,htmx,4,41045565
+41062176,poll_option,Negative 50 is an even number.,2,41062175
+41062177,poll_option,Negative 50 is an odd number.,1,41062175
+41062178,poll_option,Negative numbers cannot be even or odd.,1,41062175
+41106264,poll_option,"No, I&#x27;m not running a PostgreSQL server on 32-bit hardware.",3,41106263
+41106265,poll_option,"Yes, but my PostgreSQL server on 32-bit hardware have modest performance demands.",2,41106263
+41106266,poll_option,"Yes, and maintaining high performance on my 32-bit PostgreSQL server is crucial.",1,41106263
+41314419,poll_option,Never!,2,41314418
+41314420,poll_option,0,1,41314418
+41314421,poll_option,1,1,41314418
+41314422,poll_option,2,1,41314418
+41314423,poll_option,3,1,41314418
+41314424,poll_option,4,1,41314418
+41314425,poll_option,5,2,41314418
+41314426,poll_option,6,1,41314418
+41314427,poll_option,7,1,41314418
+41314428,poll_option,8,1,41314418
+41314429,poll_option,9,1,41314418
+41314430,poll_option,10+,2,41314418
+41483188,poll_option,Alice (quality),1,41483187
+41483189,poll_option,Bob (quantity),2,41483187
+41542791,poll_option,- Tech Companies &amp; Platforms,1,41542790
+41542792,poll_option,- Phone Companies &#x2F; ISPs,1,41542790
+41542793,poll_option,- OEMs,1,41542790
+41542794,poll_option,- FVEY Mass Interception,1,41542790
+41542795,poll_option,- NSA Bullrun,1,41542790
+41542796,poll_option,- US Law Enforcement,1,41542790
+41542797,poll_option,- Other State Mass Interception,1,41542790
+41542798,poll_option,- Domestic Intelligence Agency,1,41542790
+41542799,poll_option,- Foreign Intelligence Agency,1,41542790
+41542800,poll_option,- Domestic Law Enforcement,1,41542790
+41542801,poll_option,"- Immigration, Customs, Border (Foreign &amp; Domestic)",1,41542790
+41542802,poll_option,- Regulatory Agencies,1,41542790
+41542803,poll_option,- Public Sector Agencies (Licensing &amp; Social Services),1,41542790
+41542804,poll_option,- Data Brokers,1,41542790
+41542805,poll_option,- Insurers,1,41542790
+41542806,poll_option,- Partners &#x2F; Spouses (Current &amp; Ex),1,41542790
+41542807,poll_option,- Employers (Current &amp; Future),1,41542790
+41542808,poll_option,- Credit Rating Agencies,1,41542790
+41542809,poll_option,- NGO &#x2F; Activists,1,41542790
+41542810,poll_option,- Other National Law Enforcement,1,41542790
+41542811,poll_option,- China State Affiliated APT,1,41542790
+41542812,poll_option,- Russia State Affiliated APT,1,41542790
+41542813,poll_option,- Iran State Affiliated APT,1,41542790
+41542814,poll_option,- Israel State Affiliated APT,1,41542790
+41542815,poll_option,- North Korea State Affiliated APT,1,41542790
+41542816,poll_option,- Security Researchers,1,41542790
+41542817,poll_option,- FAANG Employees &amp; Contractors,1,41542790
+41542818,poll_option,- Journalists,1,41542790
+41542819,poll_option,- Opposition Researchers &#x2F; Political Parties,1,41542790
+41542820,poll_option,- Fund Activism,1,41542790
+41542821,poll_option,- Organized Crime Groups (Gangs &amp; Rackets),1,41542790
+41542822,poll_option,- Petty Criminals &#x2F; Blackmailers,1,41542790
+41542823,poll_option,- Activist Hackers: Far-Right,1,41542790
+41542824,poll_option,- Activist Hackers: Far-Left,1,41542790
+41542825,poll_option,- Activist Hackers: Anonymous &#x2F; 4chan &#x2F; Single Issue Hackers,1,41542790
+41542826,poll_option,- Stalkers,1,41542790
+41542827,poll_option,- Malign AI &#x2F; Roko&#x27;s Basilisk,1,41542790
+41542828,poll_option,- All of the Above (seeking help &#x2F; security pro),1,41542790
+41550698,poll_option,"All day, front-end, it&#x27;s my job;",1,41550697
+41550699,poll_option,"All day, back-end, it&#x27;s my job;",6,41550697
+41550700,poll_option,"50% of my day, front-end, it&#x27;s not my primary job;",1,41550697
+41550701,poll_option,"50% of my day, back-end, it&#x27;s not my primary job;",3,41550697
+41550702,poll_option,"Spare time, front-end, some days most weeks;",2,41550697
+41550703,poll_option,"Spare time, back-end, some days most weeks;",1,41550697
+41550704,poll_option,Little to none.,2,41550697
+41603178,poll_option,German &#x2F; did complain,1,41603177
+41603179,poll_option,German &#x2F; did not complain,2,41603177
+41603180,poll_option,Not German &#x2F; did complain,5,41603177
+41603181,poll_option,Not German &#x2F; did not complain,4,41603177
+41610420,poll_option,- light,1,41610419
+41610421,poll_option,- dark,2,41610419
+41610422,poll_option,- auto,2,41610419
+41610429,poll_option,light,2,41610428
+41610430,poll_option,dark,4,41610428
+41610431,poll_option,auto,2,41610428
+41717935,poll_option,yes,6,41717934
+41717936,poll_option,no,7,41717934
+41741394,poll_option,1 to 10,7,41741393
+41741395,poll_option,10 to 25,4,41741393
+41741396,poll_option,25 to 75,2,41741393
+41741397,poll_option,75 to 200,3,41741393
+41741398,poll_option,200 to 500,4,41741393
+41741399,poll_option,500 to 1000,4,41741393
+41741400,poll_option,1000+,1,41741393
+41852212,poll_option,Yes - have active license,7,41852211
+41852213,poll_option,"Yes&#x27;ish - had license previously, but is now expired",2,41852211
+41852214,poll_option,"No&#x27;ish - never had a license, but have thought about it",3,41852211
+41852215,poll_option,"Hard no - never had one, never thought about it",8,41852211
+41853256,poll_option,Will soon.,1,41852211
+41881368,poll_option,"No, I do not",79,41881367
+41881369,poll_option,"Yes, I do",66,41881367
+41881370,poll_option,I use Firefox Container Tabs,53,41881367
+41881371,poll_option,Other (comment),5,41881367
+42243215,poll_option,Floorp Browser,1,42243214
+42243216,poll_option,Mozilla Firefox,6,42243214
+42243217,poll_option,Google Chrome,3,42243214
+42243218,poll_option,Zen-Browser,2,42243214
+42243219,poll_option,Librewolf,1,42243214
+42243220,poll_option,Safari,4,42243214
+42243221,poll_option,Lynx&#x2F;Links,1,42243214
+42243222,poll_option,Arc,1,42243214
+42243223,poll_option,Opera,1,42243214
+42243224,poll_option,Microsoft Edge,3,42243214
+42243225,poll_option,Netsurf,1,42243214
+42243226,poll_option,Midori,1,42243214
+42243227,poll_option,Brave,4,42243214
+42243228,poll_option,Chromium,1,42243214
+42243229,poll_option,Waterfox,1,42243214
+42243230,poll_option,Pale moon,1,42243214
+42243231,poll_option,Icecat,1,42243214
+42243232,poll_option,Basilisk,1,42243214
+42243233,poll_option,Dooble,1,42243214
+42243265,poll_option,Tor Browser,2,42243214
+42243268,poll_option,Vivaldi,3,42243214
+42243281,poll_option,Konqueror Browser,1,42243214
+42243285,poll_option,Qutebrowser,1,42243214
+42243298,poll_option,Blisk,1,42243214
+42243302,poll_option,Penny Wise,1,42243214
+42243305,poll_option,Vimb,1,42243214
+42243308,poll_option,Wexond,1,42243214
+42374577,poll_option,2,1,42374576
+42374578,poll_option,4,3,42374576
+42374579,poll_option,6,1,42374576
+42374580,poll_option,8,1,42374576
+42374581,poll_option,10,1,42374576
+42374582,poll_option,More,1,42374576
+42382808,poll_option,"Yes, for 1 service",4,42382807
+42382809,poll_option,"Yes, for multiple services",4,42382807
+42382810,poll_option,No,8,42382807
+42486444,poll_option,"Yes, most of the time",2,42486443
+42486445,poll_option,"Often, at least 25% of the time",1,42486443
+42486446,poll_option,Rarely,1,42486443
+42486447,poll_option,No,1,42486443

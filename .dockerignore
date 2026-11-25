@@ -1,0 +1,14 @@
+.git
+.venv
+.env
+.vscode
+__pycache__
+**/__pycache__
+*.pyc
+.pytest_cache
+
+# Exclude local datasets and caches.
+data/
+
+# Exclude the large original archive.
+hn-raw-2024.zip

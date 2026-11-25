@@ -1,0 +1,50 @@
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: hn
+      POSTGRES_PASSWORD: local_demo_password
+      POSTGRES_DB: hackernews
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hn -d hackernews"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  init:
+    build: .
+    command: ["python", "final/init_db.py"]
+    environment:
+      DATABASE_URL: postgresql://hn:local_demo_password@db:5432/hackernews
+      DATA_MODE: ${DATA_MODE:-sample}
+      MAX_ROWS: "100000"
+      FETCH_USERS: "0"
+    volumes:
+      - raw_cache:/app/data/raw
+    depends_on:
+      db:
+        condition: service_healthy
+
+  dashboard:
+    build: .
+    command:
+      - streamlit
+      - run
+      - final/dashboard/app.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+      - --server.headless=true
+    ports:
+      - "${DASHBOARD_PORT:-8501}:8501"
+    environment:
+      DATABASE_URL: postgresql://hn:local_demo_password@db:5432/hackernews
+    depends_on:
+      init:
+        condition: service_completed_successfully
+
+volumes:
+  postgres_data:
+  raw_cache:
